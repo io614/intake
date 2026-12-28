@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en-SG"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Intake — Singapore admission trends</title><link rel="icon" href="logo.svg"><link rel="stylesheet" href="fonts/fonts.css"><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><nav><div class="logo"><img src="logo.svg" width="32" alt="">Intake</div><span class="where">Singapore</span>
+<button id="method"><svg viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5V19Q7 17 12 20Q17 17 22 19V5Q17 3 12 6V20"/></svg>Methodology</button>
+<button id="download" class="blue"><svg viewBox="0 0 24 24"><path d="M12 3V15M7 10L12 15L17 10M4 15V20H20V15"/></svg>Download data</button></nav></header>
+<main>
+<h1>Admission trends</h1>
+<div class="intro"><p>Compare indicative grade profiles across Singapore universities.</p><span id="range"></span></div>
+<div class="layout">
+<article>
+<section class="plot">
+<div class="controls"><div class="segment" id="metrics"><button data-m="rp90" title="Historical rank points">RP / 90</button><button data-m="rp70">RP / 70</button><button data-m="gpa">Poly GPA</button><button data-m="intake">Places</button></div>
+<div class="period"><button data-y="5">5Y</button><button data-y="10">10Y</button><button data-y="0">All</button></div></div>
+<div id="caption"></div>
+<div id="graph"><svg id="chart" role="img" aria-label="Historical programme comparison"></svg><div id="tip" hidden></div></div>
+<div id="legend"></div>
+</section>
+<section class="compare"><div class="title"><h2>Year in focus</h2><select id="year" aria-label="Academic year"></select></div>
+<div class="scroll"><table><thead><tr><th>Programme</th><th>Grades</th><th>RP / 90</th><th>RP / 70</th><th>GPA</th><th>Places</th></tr></thead><tbody></tbody></table></div></section>
+</article>
+<aside><section><div class="title"><h2>Programmes</h2><button id="clear">Clear all</button></div>
+<div class="search"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="M15 15L21 21"/></svg><input type="search" id="find" placeholder="Search programmes" aria-label="Search programmes"></div>
+<div class="segment" id="schools"><button>All</button><button>NUS</button><button>NTU</button><button>SMU</button></div>
+<div id="list"></div><footer><span id="count" aria-live="polite"></span><button id="reset">Reset</button></footer></section></aside>
+</div>
+<p class="note">Indicative profiles describe past offers. Meeting a previous profile does not guarantee admission.</p>
+</main>
+<dialog id="info"><form method="dialog"><button aria-label="Close">×</button></form><h2>Reading the data</h2>
+<p>Each year marks the start of an academic year. Grades and polytechnic GPAs reflect the 10th percentile of applicants offered a place. Places are intake counts. A gap means the source had no value.</p>
+<h3>Rank points (RP)</h3><p>For the historical 90-point scale we add three H2 subjects, one H1 content subject and assumed Cs for General Paper and Project Work. H2 grades A, B, C, D and E earn 20, 17.5, 15, 12.5 and 10. H1 earns half.</p>
+<p>The 70-point view is an estimate using the same three H2 grades plus a C in General Paper (7.5 points). It excludes the H1 content subject, Project Work and optional adjustments. The archive’s own RP70 column uses a different convention and is kept only in the raw CSV. Neither view predicts an individual admission score.</p>
+<h3>Sources and coverage</h3>
+<p>Historical tables from SGSchoolKaki for <a href="https://sgschoolkaki.com/nus-igp-historical">NUS</a>, <a href="https://sgschoolkaki.com/ntu-igp-historical">NTU</a> and <a href="https://sgschoolkaki.com/smu-igp-historical">SMU</a>. Coverage follows the archive. Names, selection criteria and programme groupings can change over time.</p>
+<p>Check current requirements at <a href="https://www.nus.edu.sg/oam/admissions/indicative-grade-profile">NUS</a>, <a href="https://www.ntu.edu.sg/admissions/undergraduate/important-links/indicative-grade-profile">NTU</a> and <a href="https://admissions.smu.edu.sg/admissions-requirements/indicative-grade-profile">SMU</a>.</p></dialog>
+<dialog id="exports"><form method="dialog"><button aria-label="Close">×</button></form><h2>Download data</h2><p>Full archive, including programmes outside your selection.</p>
+<a download href="data/igp.csv">Normalized data <b>CSV</b></a><a download href="data/igp.json">Normalized data <b>JSON</b></a><a download href="data/raw.csv">Original table values <b>CSV</b></a></dialog>
+<script type="module" src="main.js"></script></body></html>

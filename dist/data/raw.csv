@@ -1,0 +1,937 @@
+university,programme,faculty,year,grade,source_rp90,source_rp70,gpa,intake,source
+NUS,Law*,Law,2025,AAA/A,85,70,—,252,https://sgschoolkaki.com/nus-igp-historical
+NUS,Law*,Law,2024,AAA/A,85,70,3.86,246,https://sgschoolkaki.com/nus-igp-historical
+NUS,Law*,Law,2023,AAA/A,85,70,3.75,233,https://sgschoolkaki.com/nus-igp-historical
+NUS,Law*,Law,2022,AAA/A,85,70,3.82,244,https://sgschoolkaki.com/nus-igp-historical
+NUS,Law*,Law,2021,AAA/A,85,70,3.87,234,https://sgschoolkaki.com/nus-igp-historical
+NUS,Law*,Law,2020,AAA/A,85,70,3.81,219,https://sgschoolkaki.com/nus-igp-historical
+NUS,Law*,Law,2019,AAA/A,85,70,3.86,223,https://sgschoolkaki.com/nus-igp-historical
+NUS,Law*,Law,2018,AAA/A,85,70,3.77,250,https://sgschoolkaki.com/nus-igp-historical
+NUS,Law*,Law,2017,AAA/A,85,70,3.80,227,https://sgschoolkaki.com/nus-igp-historical
+NUS,Law*,Law,2016,AAA/A,85,70,3.84,237,https://sgschoolkaki.com/nus-igp-historical
+NUS,Law*,Law,2015,AAA/A,85,70,3.83,253,https://sgschoolkaki.com/nus-igp-historical
+NUS,Law*,Law,2014,AAA/A,85,70,3.79,242,https://sgschoolkaki.com/nus-igp-historical
+NUS,Medicine*,Medicine,2025,AAA/A,85,70,3.87,286,https://sgschoolkaki.com/nus-igp-historical
+NUS,Medicine*,Medicine,2024,AAA/A,85,70,3.74,284,https://sgschoolkaki.com/nus-igp-historical
+NUS,Medicine*,Medicine,2023,AAA/A,85,70,3.78,280,https://sgschoolkaki.com/nus-igp-historical
+NUS,Medicine*,Medicine,2022,AAA/A,85,70,3.86,294,https://sgschoolkaki.com/nus-igp-historical
+NUS,Medicine*,Medicine,2021,AAA/A,85,70,3.82,303,https://sgschoolkaki.com/nus-igp-historical
+NUS,Medicine*,Medicine,2020,AAA/A,85,70,3.89,315,https://sgschoolkaki.com/nus-igp-historical
+NUS,Medicine*,Medicine,2019,AAA/A,85,70,3.94,280,https://sgschoolkaki.com/nus-igp-historical
+NUS,Medicine*,Medicine,2018,AAA/A,85,70,—,299,https://sgschoolkaki.com/nus-igp-historical
+NUS,Medicine*,Medicine,2017,AAA/A,85,70,3.91,303,https://sgschoolkaki.com/nus-igp-historical
+NUS,Medicine*,Medicine,2016,AAA/A,85,70,3.92,302,https://sgschoolkaki.com/nus-igp-historical
+NUS,Medicine*,Medicine,2015,AAA/A,85,70,3.92,300,https://sgschoolkaki.com/nus-igp-historical
+NUS,Medicine*,Medicine,2014,AAA/A,85,70,3.87,301,https://sgschoolkaki.com/nus-igp-historical
+NUS,Nursing*,Medicine,2025,CCD/C,65,50,3.18,343,https://sgschoolkaki.com/nus-igp-historical
+NUS,Nursing*,Medicine,2024,CCD/B,66.25,51.3,3.23,330,https://sgschoolkaki.com/nus-igp-historical
+NUS,Nursing*,Medicine,2023,CCD/B,66.25,51.3,3.28,346,https://sgschoolkaki.com/nus-igp-historical
+NUS,Nursing*,Medicine,2022,CCD/B,66.25,51.3,3.42,314,https://sgschoolkaki.com/nus-igp-historical
+NUS,Nursing*,Medicine,2021,CCC/C,67.5,52.5,3.41,338,https://sgschoolkaki.com/nus-igp-historical
+NUS,Nursing*,Medicine,2020,CCD/B,66.25,51.3,3.25,293,https://sgschoolkaki.com/nus-igp-historical
+NUS,Nursing*,Medicine,2019,CCD/B,66.25,51.3,3.33,311,https://sgschoolkaki.com/nus-igp-historical
+NUS,Nursing*,Medicine,2018,CCC/C,67.5,52.5,3.37,316,https://sgschoolkaki.com/nus-igp-historical
+NUS,Nursing*,Medicine,2017,CCC/B,68.75,53.8,3.48,232,https://sgschoolkaki.com/nus-igp-historical
+NUS,Nursing*,Medicine,2016,BCC/C,70,55,3.39,155,https://sgschoolkaki.com/nus-igp-historical
+NUS,Nursing*,Medicine,2015,CCC/B,68.75,53.8,3.45,148,https://sgschoolkaki.com/nus-igp-historical
+NUS,Nursing*,Medicine,2014,CCC/B,68.75,53.8,3.42,115,https://sgschoolkaki.com/nus-igp-historical
+NUS,Dentistry*,Dentistry,2025,AAA/A,85,70,—,80,https://sgschoolkaki.com/nus-igp-historical
+NUS,Dentistry*,Dentistry,2024,AAA/A,85,70,—,80,https://sgschoolkaki.com/nus-igp-historical
+NUS,Dentistry*,Dentistry,2023,AAA/A,85,70,—,80,https://sgschoolkaki.com/nus-igp-historical
+NUS,Dentistry*,Dentistry,2022,AAA/A,85,70,—,80,https://sgschoolkaki.com/nus-igp-historical
+NUS,Dentistry*,Dentistry,2021,AAA/A,85,70,—,81,https://sgschoolkaki.com/nus-igp-historical
+NUS,Dentistry*,Dentistry,2020,AAA/A,85,70,—,72,https://sgschoolkaki.com/nus-igp-historical
+NUS,Dentistry*,Dentistry,2019,AAA/A,85,70,—,60,https://sgschoolkaki.com/nus-igp-historical
+NUS,Dentistry*,Dentistry,2018,AAA/A,85,70,—,60,https://sgschoolkaki.com/nus-igp-historical
+NUS,Dentistry*,Dentistry,2017,AAA/A,85,70,—,54,https://sgschoolkaki.com/nus-igp-historical
+NUS,Dentistry*,Dentistry,2016,AAA/A,85,70,—,54,https://sgschoolkaki.com/nus-igp-historical
+NUS,Dentistry*,Dentistry,2015,AAA/A,85,70,3.96,54,https://sgschoolkaki.com/nus-igp-historical
+NUS,Dentistry*,Dentistry,2014,AAA/A,85,70,—,54,https://sgschoolkaki.com/nus-igp-historical
+NUS,Architecture*,Design & Engineering,2025,CCC/C,67.5,52.5,3.27,165,https://sgschoolkaki.com/nus-igp-historical
+NUS,Architecture*,Design & Engineering,2024,CCC/C,67.5,52.5,3.28,149,https://sgschoolkaki.com/nus-igp-historical
+NUS,Architecture*,Design & Engineering,2023,CCC/B,68.75,53.8,3.54,135,https://sgschoolkaki.com/nus-igp-historical
+NUS,Architecture*,Design & Engineering,2022,BBC/C,72.5,57.5,3.56,140,https://sgschoolkaki.com/nus-igp-historical
+NUS,Architecture*,Design & Engineering,2021,CCC/C,67.5,52.5,3.49,159,https://sgschoolkaki.com/nus-igp-historical
+NUS,Architecture*,Design & Engineering,2020,BCC/C,70,55,3.45,155,https://sgschoolkaki.com/nus-igp-historical
+NUS,Architecture*,Design & Engineering,2019,ABB/C,77.5,62.5,3.59,160,https://sgschoolkaki.com/nus-igp-historical
+NUS,Architecture*,Design & Engineering,2018,ABB/C,77.5,62.5,3.76,149,https://sgschoolkaki.com/nus-igp-historical
+NUS,Architecture*,Design & Engineering,2017,ABB/B,78.75,63.8,3.78,148,https://sgschoolkaki.com/nus-igp-historical
+NUS,Architecture*,Design & Engineering,2016,AAB/C,80,65,3.77,149,https://sgschoolkaki.com/nus-igp-historical
+NUS,Architecture*,Design & Engineering,2015,ABB/B,78.75,63.8,3.72,149,https://sgschoolkaki.com/nus-igp-historical
+NUS,Architecture*,Design & Engineering,2014,AAB/C,80,65,3.76,151,https://sgschoolkaki.com/nus-igp-historical
+NUS,Engineering,Design & Engineering,2025,BBB/C,75,60,3.57,"1,259",https://sgschoolkaki.com/nus-igp-historical
+NUS,Engineering,Design & Engineering,2024,BBB/C,75,60,3.56,"1,247",https://sgschoolkaki.com/nus-igp-historical
+NUS,Engineering,Design & Engineering,2023,BBC/C,72.5,57.5,3.55,"1,292",https://sgschoolkaki.com/nus-igp-historical
+NUS,Engineering,Design & Engineering,2022,BCC/B,71.25,56.3,3.56,"1,167",https://sgschoolkaki.com/nus-igp-historical
+NUS,Engineering,Design & Engineering,2021,NA,—,—,—,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Engineering,Design & Engineering,2020,NA,—,—,—,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Engineering,Design & Engineering,2019,NA,—,—,—,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Engineering,Design & Engineering,2018,NA,—,—,—,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Engineering,Design & Engineering,2017,NA,—,—,—,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Engineering,Design & Engineering,2016,NA,—,—,—,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Engineering,Design & Engineering,2015,NA,—,—,—,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Engineering,Design & Engineering,2014,NA,—,—,—,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Industrial Design*,Design & Engineering,2025,BBC/B,73.75,58.8,3.56,43,https://sgschoolkaki.com/nus-igp-historical
+NUS,Industrial Design*,Design & Engineering,2024,BBB/B,76.25,61.3,3.60,51,https://sgschoolkaki.com/nus-igp-historical
+NUS,Industrial Design*,Design & Engineering,2023,ABB/B,78.75,63.8,3.55,50,https://sgschoolkaki.com/nus-igp-historical
+NUS,Industrial Design*,Design & Engineering,2022,BBC/C,72.5,57.5,3.62,44,https://sgschoolkaki.com/nus-igp-historical
+NUS,Industrial Design*,Design & Engineering,2021,BCC/B,71.25,56.3,3.61,53,https://sgschoolkaki.com/nus-igp-historical
+NUS,Industrial Design*,Design & Engineering,2020,BBC/B,73.75,58.8,3.54,47,https://sgschoolkaki.com/nus-igp-historical
+NUS,Industrial Design*,Design & Engineering,2019,ABB/C,77.5,62.5,3.88,48,https://sgschoolkaki.com/nus-igp-historical
+NUS,Industrial Design*,Design & Engineering,2018,ABB/C,77.5,62.5,3.72,43,https://sgschoolkaki.com/nus-igp-historical
+NUS,Industrial Design*,Design & Engineering,2017,AAB/C,80,65,3.70,46,https://sgschoolkaki.com/nus-igp-historical
+NUS,Industrial Design*,Design & Engineering,2016,ABB/B,78.75,63.8,3.72,41,https://sgschoolkaki.com/nus-igp-historical
+NUS,Industrial Design*,Design & Engineering,2015,BBB/B,76.25,61.3,3.59,48,https://sgschoolkaki.com/nus-igp-historical
+NUS,Industrial Design*,Design & Engineering,2014,BBB/B,76.25,61.3,3.73,51,https://sgschoolkaki.com/nus-igp-historical
+NUS,Landscape Architecture*,Design & Engineering,2025,CCC/B,68.75,53.8,3.37,47,https://sgschoolkaki.com/nus-igp-historical
+NUS,Landscape Architecture*,Design & Engineering,2024,CCC/B,68.75,53.8,3.40,39,https://sgschoolkaki.com/nus-igp-historical
+NUS,Landscape Architecture*,Design & Engineering,2023,CCC/B,68.75,53.8,3.36,52,https://sgschoolkaki.com/nus-igp-historical
+NUS,Landscape Architecture*,Design & Engineering,2022,BCC/B,71.25,56.3,3.38,32,https://sgschoolkaki.com/nus-igp-historical
+NUS,Landscape Architecture*,Design & Engineering,2021,BCC/B,71.25,56.3,3.41,28,https://sgschoolkaki.com/nus-igp-historical
+NUS,Landscape Architecture*,Design & Engineering,2020,BCC/C,70,55,3.38,34,https://sgschoolkaki.com/nus-igp-historical
+NUS,Landscape Architecture*,Design & Engineering,2019,NA,—,—,—,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Landscape Architecture*,Design & Engineering,2018,NA,—,—,—,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Landscape Architecture*,Design & Engineering,2017,NA,—,—,—,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Landscape Architecture*,Design & Engineering,2016,NA,—,—,—,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Landscape Architecture*,Design & Engineering,2015,NA,—,—,—,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Landscape Architecture*,Design & Engineering,2014,NA,—,—,—,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Computing (Business Analytics),Computing,2025,AAA/A,85,70,3.75,274,https://sgschoolkaki.com/nus-igp-historical
+NUS,Computing (Business Analytics),Computing,2024,AAA/A,85,70,3.81,270,https://sgschoolkaki.com/nus-igp-historical
+NUS,Computing (Business Analytics),Computing,2023,AAA/A,85,70,3.78,326,https://sgschoolkaki.com/nus-igp-historical
+NUS,Computing (Business Analytics),Computing,2022,AAA/A,85,70,3.81,295,https://sgschoolkaki.com/nus-igp-historical
+NUS,Computing (Business Analytics),Computing,2021,AAA/A,85,70,3.84,271,https://sgschoolkaki.com/nus-igp-historical
+NUS,Computing (Business Analytics),Computing,2020,AAA/A,85,70,3.83,228,https://sgschoolkaki.com/nus-igp-historical
+NUS,Computing (Business Analytics),Computing,2019,AAA/A,85,70,3.81,241,https://sgschoolkaki.com/nus-igp-historical
+NUS,Computing (Business Analytics),Computing,2018,AAA/B,83.75,68.8,3.73,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Computing (Business Analytics),Computing,2017,AAA/A,85,70,3.81,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Computing (Business Analytics),Computing,2016,AAA/A,85,70,3.90,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Computing (Business Analytics),Computing,2015,AAA/A,85,70,3.81,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Computing (Business Analytics),Computing,2014,AAB/B,81.25,66.3,3.84,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Business Artificial Intelligence SystemsNEW,Computing,2025,AAA/B,83.75,68.8,3.71,93,https://sgschoolkaki.com/nus-igp-historical
+NUS,Business Artificial Intelligence SystemsNEW,Computing,2024,NA,—,—,—,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Business Artificial Intelligence SystemsNEW,Computing,2023,NA,—,—,—,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Business Artificial Intelligence SystemsNEW,Computing,2022,NA,—,—,—,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Business Artificial Intelligence SystemsNEW,Computing,2021,NA,—,—,—,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Business Artificial Intelligence SystemsNEW,Computing,2020,NA,—,—,—,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Business Artificial Intelligence SystemsNEW,Computing,2019,NA,—,—,—,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Business Artificial Intelligence SystemsNEW,Computing,2018,NA,—,—,—,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Business Artificial Intelligence SystemsNEW,Computing,2017,NA,—,—,—,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Business Artificial Intelligence SystemsNEW,Computing,2016,NA,—,—,—,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Business Artificial Intelligence SystemsNEW,Computing,2015,NA,—,—,—,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Business Artificial Intelligence SystemsNEW,Computing,2014,NA,—,—,—,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Computing (Computer Science),Computing,2025,AAA/A,85,70,3.81,893,https://sgschoolkaki.com/nus-igp-historical
+NUS,Computing (Computer Science),Computing,2024,AAA/A,85,70,3.80,979,https://sgschoolkaki.com/nus-igp-historical
+NUS,Computing (Computer Science),Computing,2023,AAA/A,85,70,3.84,923,https://sgschoolkaki.com/nus-igp-historical
+NUS,Computing (Computer Science),Computing,2022,AAA/A,85,70,3.84,858,https://sgschoolkaki.com/nus-igp-historical
+NUS,Computing (Computer Science),Computing,2021,AAA/A,85,70,3.86,777,https://sgschoolkaki.com/nus-igp-historical
+NUS,Computing (Computer Science),Computing,2020,AAA/A,85,70,3.86,716,https://sgschoolkaki.com/nus-igp-historical
+NUS,Computing (Computer Science),Computing,2019,AAA/A,85,70,3.86,596,https://sgschoolkaki.com/nus-igp-historical
+NUS,Computing (Computer Science),Computing,2018,AAA/B,83.75,68.8,3.74,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Computing (Computer Science),Computing,2017,AAA/A,85,70,3.77,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Computing (Computer Science),Computing,2016,AAA/A,85,70,3.75,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Computing (Computer Science),Computing,2015,AAA/A,85,70,3.74,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Computing (Computer Science),Computing,2014,AAA/C,82.5,67.5,3.65,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Computing (Information Security),Computing,2025,AAA/B,83.75,68.8,3.88,47,https://sgschoolkaki.com/nus-igp-historical
+NUS,Computing (Information Security),Computing,2024,AAA/A,85,70,3.83,53,https://sgschoolkaki.com/nus-igp-historical
+NUS,Computing (Information Security),Computing,2023,AAA/C,82.5,67.5,3.89,61,https://sgschoolkaki.com/nus-igp-historical
+NUS,Computing (Information Security),Computing,2022,AAA/B,83.75,68.8,3.80,46,https://sgschoolkaki.com/nus-igp-historical
+NUS,Computing (Information Security),Computing,2021,AAA/A,85,70,3.79,40,https://sgschoolkaki.com/nus-igp-historical
+NUS,Computing (Information Security),Computing,2020,AAA/A,85,70,3.79,69,https://sgschoolkaki.com/nus-igp-historical
+NUS,Computing (Information Security),Computing,2019,AAA/A,85,70,3.84,53,https://sgschoolkaki.com/nus-igp-historical
+NUS,Computing (Information Security),Computing,2018,AAA/B,83.75,68.8,3.76,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Computing (Information Security),Computing,2017,AAA/A,85,70,3.82,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Computing (Information Security),Computing,2016,AAB/B,81.25,66.3,3.73,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Computing (Information Security),Computing,2015,AAA/B,83.75,68.8,—,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Computing (Information Security),Computing,2014,NA,—,—,—,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Computer Engineering,Design & Engineering,2025,AAA/A,85,70,3.81,203,https://sgschoolkaki.com/nus-igp-historical
+NUS,Computer Engineering,Design & Engineering,2024,AAA/A,85,70,3.81,234,https://sgschoolkaki.com/nus-igp-historical
+NUS,Computer Engineering,Design & Engineering,2023,AAB/C,80,65,3.85,263,https://sgschoolkaki.com/nus-igp-historical
+NUS,Computer Engineering,Design & Engineering,2022,AAB/B,81.25,66.3,3.88,182,https://sgschoolkaki.com/nus-igp-historical
+NUS,Computer Engineering,Design & Engineering,2021,AAA/C,82.5,67.5,3.85,197,https://sgschoolkaki.com/nus-igp-historical
+NUS,Computer Engineering,Design & Engineering,2020,AAA/B,83.75,68.8,3.87,166,https://sgschoolkaki.com/nus-igp-historical
+NUS,Computer Engineering,Design & Engineering,2019,AAB/C,80,65,3.87,181,https://sgschoolkaki.com/nus-igp-historical
+NUS,Computer Engineering,Design & Engineering,2018,AAB/C,80,65,3.74,174,https://sgschoolkaki.com/nus-igp-historical
+NUS,Computer Engineering,Design & Engineering,2017,AAB/C,80,65,3.81,141,https://sgschoolkaki.com/nus-igp-historical
+NUS,Computer Engineering,Design & Engineering,2016,AAB/C,80,65,3.77,139,https://sgschoolkaki.com/nus-igp-historical
+NUS,Computer Engineering,Design & Engineering,2015,BBB/B,76.25,61.3,3.77,102,https://sgschoolkaki.com/nus-igp-historical
+NUS,Computer Engineering,Design & Engineering,2014,BBC/C,72.5,57.5,3.78,87,https://sgschoolkaki.com/nus-igp-historical
+NUS,Data Science & Economics,Humanities and Sciences,2025,AAA/A,85,70,—,103,https://sgschoolkaki.com/nus-igp-historical
+NUS,Data Science & Economics,Humanities and Sciences,2024,AAA/A,85,70,—,99,https://sgschoolkaki.com/nus-igp-historical
+NUS,Data Science & Economics,Humanities and Sciences,2023,AAA/A,85,70,—,95,https://sgschoolkaki.com/nus-igp-historical
+NUS,Data Science & Economics,Humanities and Sciences,2022,AAA/B,83.75,68.8,—,89,https://sgschoolkaki.com/nus-igp-historical
+NUS,Data Science & Economics,Humanities and Sciences,2021,AAA/B,83.75,68.8,—,47,https://sgschoolkaki.com/nus-igp-historical
+NUS,Data Science & Economics,Humanities and Sciences,2020,NA,—,—,—,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Data Science & Economics,Humanities and Sciences,2019,NA,—,—,—,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Data Science & Economics,Humanities and Sciences,2018,NA,—,—,—,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Data Science & Economics,Humanities and Sciences,2017,NA,—,—,—,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Data Science & Economics,Humanities and Sciences,2016,NA,—,—,—,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Data Science & Economics,Humanities and Sciences,2015,NA,—,—,—,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Data Science & Economics,Humanities and Sciences,2014,NA,—,—,—,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Environmental Studies,Humanities and Sciences,2025,AAA/B,83.75,68.8,3.67,45,https://sgschoolkaki.com/nus-igp-historical
+NUS,Environmental Studies,Humanities and Sciences,2024,AAA/C,82.5,67.5,3.70,43,https://sgschoolkaki.com/nus-igp-historical
+NUS,Environmental Studies,Humanities and Sciences,2023,AAA/B,83.75,68.8,—,40,https://sgschoolkaki.com/nus-igp-historical
+NUS,Environmental Studies,Humanities and Sciences,2022,AAB/C,80,65,—,27,https://sgschoolkaki.com/nus-igp-historical
+NUS,Environmental Studies,Humanities and Sciences,2021,AAB/B,81.25,66.3,—,45,https://sgschoolkaki.com/nus-igp-historical
+NUS,Environmental Studies,Humanities and Sciences,2020,AAA/C,82.5,67.5,—,46,https://sgschoolkaki.com/nus-igp-historical
+NUS,Environmental Studies,Humanities and Sciences,2019,AAA/C,82.5,67.5,—,47,https://sgschoolkaki.com/nus-igp-historical
+NUS,Environmental Studies,Humanities and Sciences,2018,AAA/C,82.5,67.5,3.74,48,https://sgschoolkaki.com/nus-igp-historical
+NUS,Environmental Studies,Humanities and Sciences,2017,AAA/C,82.5,67.5,3.81,48,https://sgschoolkaki.com/nus-igp-historical
+NUS,Environmental Studies,Humanities and Sciences,2016,AAA/A,85,70,3.80,52,https://sgschoolkaki.com/nus-igp-historical
+NUS,Environmental Studies,Humanities and Sciences,2015,AAA/C,82.5,67.5,3.83,57,https://sgschoolkaki.com/nus-igp-historical
+NUS,Environmental Studies,Humanities and Sciences,2014,AAA/B,83.75,68.8,3.81,56,https://sgschoolkaki.com/nus-igp-historical
+NUS,Food Science & Technology,Humanities and Sciences,2025,AAA/C,82.5,67.5,3.64,45,https://sgschoolkaki.com/nus-igp-historical
+NUS,Food Science & Technology,Humanities and Sciences,2024,AAA/B,83.75,68.8,3.86,48,https://sgschoolkaki.com/nus-igp-historical
+NUS,Food Science & Technology,Humanities and Sciences,2023,AAA/A,85,70,3.86,50,https://sgschoolkaki.com/nus-igp-historical
+NUS,Food Science & Technology,Humanities and Sciences,2022,AAA/A,85,70,3.86,54,https://sgschoolkaki.com/nus-igp-historical
+NUS,Food Science & Technology,Humanities and Sciences,2021,AAA/A,85,70,—,52,https://sgschoolkaki.com/nus-igp-historical
+NUS,Food Science & Technology,Humanities and Sciences,2020,AAA/A,85,70,—,50,https://sgschoolkaki.com/nus-igp-historical
+NUS,Food Science & Technology,Humanities and Sciences,2019,AAA/A,85,70,—,57,https://sgschoolkaki.com/nus-igp-historical
+NUS,Food Science & Technology,Humanities and Sciences,2018,AAA/C,82.5,67.5,3.85,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Food Science & Technology,Humanities and Sciences,2017,AAB/B,81.25,66.3,—,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Food Science & Technology,Humanities and Sciences,2016,NA,—,—,3.92,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Food Science & Technology,Humanities and Sciences,2015,NA,—,—,3.75,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Food Science & Technology,Humanities and Sciences,2014,NA,—,—,3.88,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Humanities & Sciences,Humanities and Sciences,2025,ABB/C,77.5,62.5,3.63,"1,976",https://sgschoolkaki.com/nus-igp-historical
+NUS,Humanities & Sciences,Humanities and Sciences,2024,ABB/B,78.75,63.8,3.61,"1,893",https://sgschoolkaki.com/nus-igp-historical
+NUS,Humanities & Sciences,Humanities and Sciences,2023,ABB/B,78.75,63.8,3.62,"1,949",https://sgschoolkaki.com/nus-igp-historical
+NUS,Humanities & Sciences,Humanities and Sciences,2022,ABB/C,77.5,62.5,3.67,"1,971",https://sgschoolkaki.com/nus-igp-historical
+NUS,Humanities & Sciences,Humanities and Sciences,2021,ABB/B,78.75,63.8,3.79,"2,100",https://sgschoolkaki.com/nus-igp-historical
+NUS,Humanities & Sciences,Humanities and Sciences,2020,NA,—,—,—,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Humanities & Sciences,Humanities and Sciences,2019,NA,—,—,—,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Humanities & Sciences,Humanities and Sciences,2018,NA,—,—,—,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Humanities & Sciences,Humanities and Sciences,2017,NA,—,—,—,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Humanities & Sciences,Humanities and Sciences,2016,NA,—,—,—,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Humanities & Sciences,Humanities and Sciences,2015,NA,—,—,—,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Humanities & Sciences,Humanities and Sciences,2014,NA,—,—,—,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Pharmaceutical Science,Humanities and Sciences,2025,AAA/A,85,70,3.93,65,https://sgschoolkaki.com/nus-igp-historical
+NUS,Pharmaceutical Science,Humanities and Sciences,2024,AAA/A,85,70,3.91,68,https://sgschoolkaki.com/nus-igp-historical
+NUS,Pharmaceutical Science,Humanities and Sciences,2023,AAA/A,85,70,—,72,https://sgschoolkaki.com/nus-igp-historical
+NUS,Pharmaceutical Science,Humanities and Sciences,2022,AAA/A,85,70,—,63,https://sgschoolkaki.com/nus-igp-historical
+NUS,Pharmaceutical Science,Humanities and Sciences,2021,AAA/A,85,70,—,59,https://sgschoolkaki.com/nus-igp-historical
+NUS,Pharmaceutical Science,Humanities and Sciences,2020,AAA/A,85,70,—,46,https://sgschoolkaki.com/nus-igp-historical
+NUS,Pharmaceutical Science,Humanities and Sciences,2019,AAA/A,85,70,—,48,https://sgschoolkaki.com/nus-igp-historical
+NUS,Pharmaceutical Science,Humanities and Sciences,2018,AAA/A,85,70,—,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Pharmaceutical Science,Humanities and Sciences,2017,NA,—,—,—,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Pharmaceutical Science,Humanities and Sciences,2016,NA,—,—,—,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Pharmaceutical Science,Humanities and Sciences,2015,NA,—,—,—,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Pharmaceutical Science,Humanities and Sciences,2014,NA,—,—,—,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Pharmacy,Humanities and Sciences,2025,AAA/C,82.5,67.5,3.73,193,https://sgschoolkaki.com/nus-igp-historical
+NUS,Pharmacy,Humanities and Sciences,2024,AAA/B,83.75,68.8,3.80,155,https://sgschoolkaki.com/nus-igp-historical
+NUS,Pharmacy,Humanities and Sciences,2023,AAA/A,85,70,3.85,143,https://sgschoolkaki.com/nus-igp-historical
+NUS,Pharmacy,Humanities and Sciences,2022,AAA/A,85,70,3.86,154,https://sgschoolkaki.com/nus-igp-historical
+NUS,Pharmacy,Humanities and Sciences,2021,AAA/A,85,70,3.91,169,https://sgschoolkaki.com/nus-igp-historical
+NUS,Pharmacy,Humanities and Sciences,2020,AAA/B,83.75,68.8,3.90,153,https://sgschoolkaki.com/nus-igp-historical
+NUS,Pharmacy,Humanities and Sciences,2019,AAA/A,85,70,—,156,https://sgschoolkaki.com/nus-igp-historical
+NUS,Pharmacy,Humanities and Sciences,2018,AAA/A,85,70,—,170,https://sgschoolkaki.com/nus-igp-historical
+NUS,Pharmacy,Humanities and Sciences,2017,AAA/A,85,70,3.93,181,https://sgschoolkaki.com/nus-igp-historical
+NUS,Pharmacy,Humanities and Sciences,2016,AAA/A,85,70,3.92,192,https://sgschoolkaki.com/nus-igp-historical
+NUS,Pharmacy,Humanities and Sciences,2015,AAA/A,85,70,3.92,209,https://sgschoolkaki.com/nus-igp-historical
+NUS,Pharmacy,Humanities and Sciences,2014,AAA/A,85,70,3.94,195,https://sgschoolkaki.com/nus-igp-historical
+NUS,"Philosophy, Politics & Economics*",Humanities and Sciences,2025,AAA/A,85,70,—,43,https://sgschoolkaki.com/nus-igp-historical
+NUS,"Philosophy, Politics & Economics*",Humanities and Sciences,2024,AAA/A,85,70,3.82,31,https://sgschoolkaki.com/nus-igp-historical
+NUS,"Philosophy, Politics & Economics*",Humanities and Sciences,2023,AAA/A,85,70,—,37,https://sgschoolkaki.com/nus-igp-historical
+NUS,"Philosophy, Politics & Economics*",Humanities and Sciences,2022,AAA/A,85,70,—,53,https://sgschoolkaki.com/nus-igp-historical
+NUS,"Philosophy, Politics & Economics*",Humanities and Sciences,2021,AAA/A,85,70,—,28,https://sgschoolkaki.com/nus-igp-historical
+NUS,"Philosophy, Politics & Economics*",Humanities and Sciences,2020,AAA/A,85,70,—,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,"Philosophy, Politics & Economics*",Humanities and Sciences,2019,AAA/A,85,70,—,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,"Philosophy, Politics & Economics*",Humanities and Sciences,2018,NA,—,—,—,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,"Philosophy, Politics & Economics*",Humanities and Sciences,2017,NA,—,—,—,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,"Philosophy, Politics & Economics*",Humanities and Sciences,2016,NA,—,—,—,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,"Philosophy, Politics & Economics*",Humanities and Sciences,2015,NA,—,—,—,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,"Philosophy, Politics & Economics*",Humanities and Sciences,2014,NA,—,—,—,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Business Administration,Business,2025,AAA/C,82.5,67.5,3.61,914,https://sgschoolkaki.com/nus-igp-historical
+NUS,Business Administration,Business,2024,AAA/C,82.5,67.5,3.68,857,https://sgschoolkaki.com/nus-igp-historical
+NUS,Business Administration,Business,2023,NA,—,—,—,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Business Administration,Business,2022,NA,—,—,—,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Business Administration,Business,2021,NA,—,—,—,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Business Administration,Business,2020,NA,—,—,—,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Business Administration,Business,2019,NA,—,—,—,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Business Administration,Business,2018,NA,—,—,—,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Business Administration,Business,2017,NA,—,—,—,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Business Administration,Business,2016,NA,—,—,—,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Business Administration,Business,2015,NA,—,—,—,—,https://sgschoolkaki.com/nus-igp-historical
+NUS,Business Administration,Business,2014,NA,—,—,—,—,https://sgschoolkaki.com/nus-igp-historical
+NTU,Medicine*,Lee Kong Chian Medicine,2025,AAA/A,85,70,—,189,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Medicine*,Lee Kong Chian Medicine,2024,AAA/A,85,70,—,186,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Medicine*,Lee Kong Chian Medicine,2023,AAA/A,85,70,—,150,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Medicine*,Lee Kong Chian Medicine,2022,AAA/A,85,70,—,167,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Medicine*,Lee Kong Chian Medicine,2021,AAA/A,85,70,—,168,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Medicine*,Lee Kong Chian Medicine,2020,AAA/A,85,70,—,162,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Medicine*,Lee Kong Chian Medicine,2019,AAA/A,85,70,—,149,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Medicine*,Lee Kong Chian Medicine,2018,AAA/A,85,70,—,138,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Medicine*,Lee Kong Chian Medicine,2017,AAA/A,85,70,—,120,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Medicine*,Lee Kong Chian Medicine,2016,AAA/A,85,70,—,108,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Medicine*,Lee Kong Chian Medicine,2015,AAA/A,85,70,—,90,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Medicine*,Lee Kong Chian Medicine,2014,AAA/A,85,70,—,78,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Renaissance Engineering*,Engineering,2025,AAA/A,85,70,—,62,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Renaissance Engineering*,Engineering,2024,AAA/A,85,70,—,58,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Renaissance Engineering*,Engineering,2023,AAA/A,85,70,—,54,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Renaissance Engineering*,Engineering,2022,AAA/A,85,70,—,40,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Renaissance Engineering*,Engineering,2021,AAA/A,85,70,—,37,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Renaissance Engineering*,Engineering,2020,AAA/A,85,70,—,51,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Renaissance Engineering*,Engineering,2019,AAA/A,85,70,—,55,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Renaissance Engineering*,Engineering,2018,AAA/A,85,70,—,55,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Renaissance Engineering*,Engineering,2017,AAA/A,85,70,—,60,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Renaissance Engineering*,Engineering,2016,AAA/A,85,70,—,68,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Renaissance Engineering*,Engineering,2015,AAA/A,85,70,—,58,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Renaissance Engineering*,Engineering,2014,AAA/A,85,70,—,56,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Aerospace Engineering,Engineering,2025,ABC/B,76.25,61.3,3.72,103,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Aerospace Engineering,Engineering,2024,CCC/C,67.5,52.5,3.64,108,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Aerospace Engineering,Engineering,2023,CCC/C,67.5,52.5,3.69,135,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Aerospace Engineering,Engineering,2022,AAC/B,78.75,63.8,3.55,131,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Aerospace Engineering,Engineering,2021,AAC/B,78.75,63.8,3.82,168,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Aerospace Engineering,Engineering,2020,AAB/C,80,65,3.80,144,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Aerospace Engineering,Engineering,2019,AAA/C,82.5,67.5,3.49,124,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Aerospace Engineering,Engineering,2018,AAA/B,83.75,68.8,3.83,142,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Aerospace Engineering,Engineering,2017,AAA/A,85,70,3.88,102,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Aerospace Engineering,Engineering,2016,AAA/B,83.75,68.8,3.74,130,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Aerospace Engineering,Engineering,2015,AAA/B,83.75,68.8,3.88,136,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Aerospace Engineering,Engineering,2014,AAA/B,83.75,68.8,3.81,132,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Bioengineering,Engineering,2025,BCC/B,71.25,56.3,3.56,119,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Bioengineering,Engineering,2024,BCC/D,68.75,53.8,3.51,142,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Bioengineering,Engineering,2023,BCC/D,68.75,53.8,3.52,138,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Bioengineering,Engineering,2022,BBC/C,72.5,57.5,3.57,85,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Bioengineering,Engineering,2021,ABC/C,75,60,3.53,95,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Bioengineering,Engineering,2020,BCC/B,71.25,56.3,3.63,111,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Bioengineering,Engineering,2019,BCC/B,71.25,56.3,3.69,102,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Bioengineering,Engineering,2018,BCC/D,68.75,53.8,3.55,112,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Bioengineering,Engineering,2017,BBC/D,71.25,56.3,3.47,94,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Bioengineering,Engineering,2016,BBC/D,71.25,56.3,3.45,78,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Bioengineering,Engineering,2015,BBC/D,71.25,56.3,3.42,88,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Bioengineering,Engineering,2014,BBC/C,72.5,57.5,3.61,88,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Chemical & Biomolecular Engineering,Engineering,2025,BCC/C,70,55,3.50,178,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Chemical & Biomolecular Engineering,Engineering,2024,BCC/C,70,55,3.51,189,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Chemical & Biomolecular Engineering,Engineering,2023,BCC/C,70,55,3.47,150,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Chemical & Biomolecular Engineering,Engineering,2022,BBC/C,72.5,57.5,3.71,162,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Chemical & Biomolecular Engineering,Engineering,2021,ABC/C,75,60,3.48,193,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Chemical & Biomolecular Engineering,Engineering,2020,BBC/B,73.75,58.8,3.61,173,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Chemical & Biomolecular Engineering,Engineering,2019,AAC/C,77.5,62.5,3.67,174,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Chemical & Biomolecular Engineering,Engineering,2018,AAB/B,81.25,66.3,3.81,155,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Chemical & Biomolecular Engineering,Engineering,2017,AAA/C,82.5,67.5,3.69,143,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Chemical & Biomolecular Engineering,Engineering,2016,AAA/C,82.5,67.5,3.85,143,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Chemical & Biomolecular Engineering,Engineering,2015,AAB/C,80,65,3.64,190,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Chemical & Biomolecular Engineering,Engineering,2014,AAB/B,81.25,66.3,3.81,201,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Civil Engineering,Engineering,2025,CCD/D,63.75,48.8,3.48,119,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Civil Engineering,Engineering,2024,CDD/D,61.25,46.3,3.39,137,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Civil Engineering,Engineering,2023,CCD/D,63.75,48.8,3.43,139,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Civil Engineering,Engineering,2022,CCD/D,63.75,48.8,3.49,130,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Civil Engineering,Engineering,2021,CCD/D,63.75,48.8,3.45,130,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Civil Engineering,Engineering,2020,CDD/C,62.5,47.5,3.50,144,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Civil Engineering,Engineering,2019,CCC/D,66.25,51.3,3.44,120,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Civil Engineering,Engineering,2018,CCC/C,67.5,52.5,3.49,130,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Civil Engineering,Engineering,2017,BCC/D,68.75,53.8,3.71,125,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Civil Engineering,Engineering,2016,CCC/D,66.25,51.3,3.73,136,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Civil Engineering,Engineering,2015,BCC/D,68.75,53.8,3.55,147,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Civil Engineering,Engineering,2014,BCC/D,68.75,53.8,3.50,154,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Electrical & Electronic Engineering,Engineering,2025,CCC/D,66.25,51.3,3.48,688,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Electrical & Electronic Engineering,Engineering,2024,CCD/C,65,50,3.45,678,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Electrical & Electronic Engineering,Engineering,2023,CCD/C,65,50,3.44,652,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Electrical & Electronic Engineering,Engineering,2022,CCD/C,65,50,3.44,620,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Electrical & Electronic Engineering,Engineering,2021,CCC/D,66.25,51.3,3.45,647,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Electrical & Electronic Engineering,Engineering,2020,CDD/C,62.5,47.5,3.40,648,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Electrical & Electronic Engineering,Engineering,2019,BCC/D,68.75,53.8,3.43,608,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Electrical & Electronic Engineering,Engineering,2018,BCC/B,71.25,56.3,3.49,570,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Electrical & Electronic Engineering,Engineering,2017,BCC/C,70,55,3.56,525,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Electrical & Electronic Engineering,Engineering,2016,CCC/C,67.5,52.5,3.47,597,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Electrical & Electronic Engineering,Engineering,2015,CCD/C,65,50,3.44,644,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Electrical & Electronic Engineering,Engineering,2014,CCD/C,65,50,3.44,608,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Engineering,Engineering,2025,NA,—,—,—,17,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Engineering,Engineering,2024,NA,—,—,—,19,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Engineering,Engineering,2023,CCD/D,63.75,48.8,—,70,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Engineering,Engineering,2022,CCC/C,67.5,52.5,—,45,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Engineering,Engineering,2021,CCD/C,65,50,—,53,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Engineering,Engineering,2020,CCD/D,63.75,48.8,—,43,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Engineering,Engineering,2019,CCC/C,67.5,52.5,—,33,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Engineering,Engineering,2018,BCC/D,68.75,53.8,—,37,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Engineering,Engineering,2017,BCC/D,68.75,53.8,—,42,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Engineering,Engineering,2016,BCC/C,70,55,—,55,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Engineering,Engineering,2015,BCC/D,68.75,53.8,—,57,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Engineering,Engineering,2014,BCC/D,68.75,53.8,—,77,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Environmental Engineering,Engineering,2025,BCC/D,68.75,53.8,3.59,54,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Environmental Engineering,Engineering,2024,CCD/C,65,50,3.44,62,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Environmental Engineering,Engineering,2023,BCC/D,68.75,53.8,3.50,54,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Environmental Engineering,Engineering,2022,BCC/D,68.75,53.8,3.56,51,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Environmental Engineering,Engineering,2021,BCC/D,68.75,53.8,3.50,57,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Environmental Engineering,Engineering,2020,CCC/C,67.5,52.5,3.46,58,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Environmental Engineering,Engineering,2019,BCC/D,68.75,53.8,3.46,35,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Environmental Engineering,Engineering,2018,BCC/C,70,55,3.51,49,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Environmental Engineering,Engineering,2017,BBC/D,71.25,56.3,3.63,48,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Environmental Engineering,Engineering,2016,BBC/D,71.25,56.3,3.64,46,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Environmental Engineering,Engineering,2015,BBC/D,71.25,56.3,3.70,51,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Environmental Engineering,Engineering,2014,BBC/D,71.25,56.3,3.74,53,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Information Engineering & Media,Engineering,2025,BCC/D,68.75,53.8,3.57,120,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Information Engineering & Media,Engineering,2024,BCC/D,68.75,53.8,3.56,122,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Information Engineering & Media,Engineering,2023,BCC/D,68.75,53.8,3.62,99,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Information Engineering & Media,Engineering,2022,BCC/B,71.25,56.3,3.66,105,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Information Engineering & Media,Engineering,2021,BBC/C,72.5,57.5,3.66,91,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Information Engineering & Media,Engineering,2020,BCC/D,68.75,53.8,3.55,97,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Information Engineering & Media,Engineering,2019,BBC/B,73.75,58.8,3.49,97,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Information Engineering & Media,Engineering,2018,BBC/B,73.75,58.8,3.63,81,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Information Engineering & Media,Engineering,2017,BBC/B,73.75,58.8,3.70,90,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Information Engineering & Media,Engineering,2016,BCC/C,70,55,3.48,96,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Information Engineering & Media,Engineering,2015,BCC/D,68.75,53.8,3.53,90,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Information Engineering & Media,Engineering,2014,BCC/D,68.75,53.8,3.48,112,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Maritime Studies,Engineering,2025,BCC/C,70,55,3.59,135,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Maritime Studies,Engineering,2024,BCC/D,68.75,53.8,3.51,139,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Maritime Studies,Engineering,2023,BCC/D,68.75,53.8,3.51,145,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Maritime Studies,Engineering,2022,BCC/D,68.75,53.8,3.50,129,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Maritime Studies,Engineering,2021,BCC/D,68.75,53.8,3.50,112,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Maritime Studies,Engineering,2020,CCD/C,65,50,3.50,87,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Maritime Studies,Engineering,2019,BCC/C,70,55,3.54,86,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Maritime Studies,Engineering,2018,BCC/B,71.25,56.3,3.69,87,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Maritime Studies,Engineering,2017,BBC/C,72.5,57.5,3.68,83,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Maritime Studies,Engineering,2016,BBC/C,72.5,57.5,3.78,84,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Maritime Studies,Engineering,2015,ABC/D,73.75,58.8,3.69,84,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Maritime Studies,Engineering,2014,ABC/D,73.75,58.8,3.68,84,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Materials Engineering,Engineering,2025,BCC/D,68.75,53.8,3.43,176,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Materials Engineering,Engineering,2024,CCC/C,67.5,52.5,3.38,165,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Materials Engineering,Engineering,2023,CCC/C,67.5,52.5,3.35,157,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Materials Engineering,Engineering,2022,BCC/C,70,55,3.41,166,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Materials Engineering,Engineering,2021,BCC/C,70,55,3.39,170,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Materials Engineering,Engineering,2020,CCD/C,65,50,3.36,215,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Materials Engineering,Engineering,2019,BCC/D,68.75,53.8,3.38,211,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Materials Engineering,Engineering,2018,BBC/C,72.5,57.5,3.46,203,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Materials Engineering,Engineering,2017,BCC/C,70,55,3.49,195,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Materials Engineering,Engineering,2016,BCC/D,68.75,53.8,3.51,201,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Materials Engineering,Engineering,2015,BCC/D,68.75,53.8,3.46,239,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Materials Engineering,Engineering,2014,BCC/D,68.75,53.8,3.48,230,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Mechanical Engineering,Engineering,2025,CCD/C,65,50,3.49,422,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Mechanical Engineering,Engineering,2024,CDD/C,62.5,47.5,3.47,448,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Mechanical Engineering,Engineering,2023,CDD/C,62.5,47.5,3.39,448,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Mechanical Engineering,Engineering,2022,CCD/D,63.75,48.8,3.37,520,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Mechanical Engineering,Engineering,2021,CCC/C,67.5,52.5,3.49,492,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Mechanical Engineering,Engineering,2020,CCC/D,66.25,51.3,3.44,549,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Mechanical Engineering,Engineering,2019,BCC/D,68.75,53.8,3.40,540,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Mechanical Engineering,Engineering,2018,BCC/C,70,55,3.61,532,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Mechanical Engineering,Engineering,2017,BCC/C,70,55,3.63,530,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Mechanical Engineering,Engineering,2016,BCC/C,70,55,3.44,485,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Mechanical Engineering,Engineering,2015,CCC/D,66.25,51.3,3.46,489,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Mechanical Engineering,Engineering,2014,ABC/D,73.75,58.8,3.50,553,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Process Engineering and Synthetic Chemistry,Engineering,2025,ABC/C,75,60,—,9,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Process Engineering and Synthetic Chemistry,Engineering,2024,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Process Engineering and Synthetic Chemistry,Engineering,2023,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Process Engineering and Synthetic Chemistry,Engineering,2022,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Process Engineering and Synthetic Chemistry,Engineering,2021,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Process Engineering and Synthetic Chemistry,Engineering,2020,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Process Engineering and Synthetic Chemistry,Engineering,2019,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Process Engineering and Synthetic Chemistry,Engineering,2018,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Process Engineering and Synthetic Chemistry,Engineering,2017,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Process Engineering and Synthetic Chemistry,Engineering,2016,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Process Engineering and Synthetic Chemistry,Engineering,2015,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Process Engineering and Synthetic Chemistry,Engineering,2014,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Robotics,Engineering,2025,BBC/B,73.75,58.8,3.70,34,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Robotics,Engineering,2024,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Robotics,Engineering,2023,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Robotics,Engineering,2022,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Robotics,Engineering,2021,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Robotics,Engineering,2020,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Robotics,Engineering,2019,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Robotics,Engineering,2018,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Robotics,Engineering,2017,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Robotics,Engineering,2016,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Robotics,Engineering,2015,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Robotics,Engineering,2014,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Artificial Intelligence and Society,Computing and Data Science,2025,ABC/C,75,60,—,27,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Artificial Intelligence and Society,Computing and Data Science,2024,ABC/C,75,60,—,17,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Artificial Intelligence and Society,Computing and Data Science,2023,New Programme,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Artificial Intelligence and Society,Computing and Data Science,2022,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Artificial Intelligence and Society,Computing and Data Science,2021,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Artificial Intelligence and Society,Computing and Data Science,2020,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Artificial Intelligence and Society,Computing and Data Science,2019,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Artificial Intelligence and Society,Computing and Data Science,2018,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Artificial Intelligence and Society,Computing and Data Science,2017,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Artificial Intelligence and Society,Computing and Data Science,2016,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Artificial Intelligence and Society,Computing and Data Science,2015,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Artificial Intelligence and Society,Computing and Data Science,2014,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Computer Engineering,Computing and Data Science,2025,AAC/C,77.5,62.5,3.66,253,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Computer Engineering,Computing and Data Science,2024,ABC/C,75,60,3.65,229,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Computer Engineering,Computing and Data Science,2023,ABC/C,75,60,3.60,203,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Computer Engineering,Computing and Data Science,2022,AAC/C,77.5,62.5,3.65,180,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Computer Engineering,Computing and Data Science,2021,ABC/C,75,60,3.87,96,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Computer Engineering,Computing and Data Science,2020,AAC/B,78.75,63.8,3.77,129,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Computer Engineering,Computing and Data Science,2019,BBC/B,73.75,58.8,3.58,99,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Computer Engineering,Computing and Data Science,2018,AAC/B,78.75,63.8,3.63,90,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Computer Engineering,Computing and Data Science,2017,AAB/C,80,65,3.61,87,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Computer Engineering,Computing and Data Science,2016,ABC/C,75,60,3.56,86,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Computer Engineering,Computing and Data Science,2015,BBC/D,71.25,56.3,3.53,71,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Computer Engineering,Computing and Data Science,2014,BCC/C,70,55,3.54,93,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Computer Science,Computing and Data Science,2025,AAB/C,80,65,3.78,487,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Computer Science,Computing and Data Science,2024,AAC/B,78.75,63.8,3.75,527,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Computer Science,Computing and Data Science,2023,AAB/C,80,65,3.72,497,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Computer Science,Computing and Data Science,2022,AAA/C,82.5,67.5,3.70,402,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Computer Science,Computing and Data Science,2021,AAA/B,83.75,68.8,3.90,478,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Computer Science,Computing and Data Science,2020,AAB/B,81.25,66.3,3.92,472,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Computer Science,Computing and Data Science,2019,AAC/C,77.5,62.5,3.56,424,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Computer Science,Computing and Data Science,2018,AAB/C,80,65,3.68,347,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Computer Science,Computing and Data Science,2017,AAC/B,78.75,63.8,3.65,308,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Computer Science,Computing and Data Science,2016,ABC/C,75,60,3.61,263,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Computer Science,Computing and Data Science,2015,BBC/D,71.25,56.3,3.54,268,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Computer Science,Computing and Data Science,2014,BCC/C,70,55,3.55,265,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Data Science & Artificial Intelligence,Computing and Data Science,2025,AAB/B,81.25,66.3,3.89,202,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Data Science & Artificial Intelligence,Computing and Data Science,2024,AAB/B,81.25,66.3,3.90,160,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Data Science & Artificial Intelligence,Computing and Data Science,2023,AAA/C,82.5,67.5,3.90,121,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Data Science & Artificial Intelligence,Computing and Data Science,2022,AAA/B,83.75,68.8,3.90,75,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Data Science & Artificial Intelligence,Computing and Data Science,2021,AAA/A,85,70,—,87,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Data Science & Artificial Intelligence,Computing and Data Science,2020,AAA/A,85,70,—,74,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Data Science & Artificial Intelligence,Computing and Data Science,2019,AAB/B,81.25,66.3,—,52,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Data Science & Artificial Intelligence,Computing and Data Science,2018,AAA/B,83.75,68.8,—,24,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Data Science & Artificial Intelligence,Computing and Data Science,2017,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Data Science & Artificial Intelligence,Computing and Data Science,2016,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Data Science & Artificial Intelligence,Computing and Data Science,2015,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Data Science & Artificial Intelligence,Computing and Data Science,2014,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Double Major Programmes*,Science,2025,AAB/B,81.25,66.3,3.82,152,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Double Major Programmes*,Science,2024,AAB/B,81.25,66.3,3.83,97,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Double Major Programmes*,Science,2023,AAB/B,81.25,66.3,3.76,111,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Double Major Programmes*,Science,2022,AAB/B,81.25,66.3,3.78,93,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Double Major Programmes*,Science,2021,AAA/C,82.5,67.5,3.56,107,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Double Major Programmes*,Science,2020,AAA/C,82.5,67.5,3.85,101,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Double Major Programmes*,Science,2019,AAA/C,82.5,67.5,3.84,63,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Double Major Programmes*,Science,2018,AAA/C,82.5,67.5,—,27,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Double Major Programmes*,Science,2017,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Double Major Programmes*,Science,2016,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Double Major Programmes*,Science,2015,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Double Major Programmes*,Science,2014,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Biological Sciences*,Science,2025,AAB/C,80,65,3.64,217,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Biological Sciences*,Science,2024,AAC/C,77.5,62.5,3.66,232,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Biological Sciences*,Science,2023,AAB/D,78.75,63.8,3.73,220,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Biological Sciences*,Science,2022,AAB/C,80,65,3.71,236,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Biological Sciences*,Science,2021,AAB/B,81.25,66.3,3.67,219,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Biological Sciences*,Science,2020,AAA/C,82.5,67.5,3.70,208,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Biological Sciences*,Science,2019,AAB/B,81.25,66.3,3.71,263,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Biological Sciences*,Science,2018,AAB/B,81.25,66.3,3.79,209,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Biological Sciences*,Science,2017,AAC/C,77.5,62.5,3.78,252,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Biological Sciences*,Science,2016,ABC/C,75,60,3.68,250,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Biological Sciences*,Science,2015,ABC/D,73.75,58.8,3.54,305,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Biological Sciences*,Science,2014,BBC/C,72.5,57.5,3.58,314,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Chemistry & Biological Chemistry,Science,2025,BCC/C,70,55,3.50,170,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Chemistry & Biological Chemistry,Science,2024,BCC/C,70,55,3.61,186,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Chemistry & Biological Chemistry,Science,2023,BBC/C,72.5,57.5,3.52,200,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Chemistry & Biological Chemistry,Science,2022,BBC/C,72.5,57.5,3.57,170,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Chemistry & Biological Chemistry,Science,2021,ABC/B,76.25,61.3,3.68,180,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Chemistry & Biological Chemistry,Science,2020,BBC/B,73.75,58.8,3.63,201,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Chemistry & Biological Chemistry,Science,2019,BBC/B,73.75,58.8,3.49,231,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Chemistry & Biological Chemistry,Science,2018,ABC/C,75,60,3.66,205,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Chemistry & Biological Chemistry,Science,2017,BBC/B,73.75,58.8,3.58,198,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Chemistry & Biological Chemistry,Science,2016,BCC/C,70,55,3.50,244,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Chemistry & Biological Chemistry,Science,2015,BBC/D,71.25,56.3,3.46,236,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Chemistry & Biological Chemistry,Science,2014,BCC/C,70,55,3.57,255,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Chinese Medicine*,Science,2025,ABC/B,76.25,61.3,—,39,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Chinese Medicine*,Science,2024,ABC/C,75,60,—,27,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Chinese Medicine*,Science,2023,New Programme,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Chinese Medicine*,Science,2022,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Chinese Medicine*,Science,2021,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Chinese Medicine*,Science,2020,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Chinese Medicine*,Science,2019,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Chinese Medicine*,Science,2018,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Chinese Medicine*,Science,2017,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Chinese Medicine*,Science,2016,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Chinese Medicine*,Science,2015,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Chinese Medicine*,Science,2014,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Environmental Earth Systems Science*,Science,2025,AAB/B,81.25,66.3,—,57,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Environmental Earth Systems Science*,Science,2024,AAB/B,81.25,66.3,—,43,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Environmental Earth Systems Science*,Science,2023,AAB/B,81.25,66.3,—,48,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Environmental Earth Systems Science*,Science,2022,AAA/C,82.5,67.5,—,48,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Environmental Earth Systems Science*,Science,2021,AAA/B,83.75,68.8,—,31,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Environmental Earth Systems Science*,Science,2020,AAA/A,85,70,—,29,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Environmental Earth Systems Science*,Science,2019,AAA/B,83.75,68.8,—,34,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Environmental Earth Systems Science*,Science,2018,AAA/A,85,70,—,24,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Environmental Earth Systems Science*,Science,2017,AAA/B,83.75,68.8,—,27,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Environmental Earth Systems Science*,Science,2016,AAA/A,85,70,—,34,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Environmental Earth Systems Science*,Science,2015,AAA/B,83.75,68.8,—,30,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Environmental Earth Systems Science*,Science,2014,AAB/B,81.25,66.3,—,27,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Mathematical Sciences,Science,2025,BCC/B,71.25,56.3,3.42,135,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Mathematical Sciences,Science,2024,BBC/C,72.5,57.5,3.43,145,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Mathematical Sciences,Science,2023,BCC/D,68.75,53.8,3.53,170,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Mathematical Sciences,Science,2022,BCC/B,71.25,56.3,3.36,138,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Mathematical Sciences,Science,2021,BBC/C,72.5,57.5,—,133,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Mathematical Sciences,Science,2020,BCC/B,71.25,56.3,3.45,129,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Mathematical Sciences,Science,2019,BCC/B,71.25,56.3,—,152,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Mathematical Sciences,Science,2018,BBC/B,73.75,58.8,—,184,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Mathematical Sciences,Science,2017,BBC/C,72.5,57.5,3.60,157,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Mathematical Sciences,Science,2016,BCC/D,68.75,53.8,3.55,169,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Mathematical Sciences,Science,2015,BBC/D,71.25,56.3,3.56,178,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Mathematical Sciences,Science,2014,BBC/D,71.25,56.3,3.60,166,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Physics / Applied Physics,Science,2025,CCC/D,66.25,51.3,3.42,65,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Physics / Applied Physics,Science,2024,CCC/C,67.5,52.5,3.51,65,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Physics / Applied Physics,Science,2023,CDD/C,62.5,47.5,3.37,68,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Physics / Applied Physics,Science,2022,CCD/C,65,50,—,57,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Physics / Applied Physics,Science,2021,CCD/C,65,50,3.41,67,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Physics / Applied Physics,Science,2020,BCC/D,68.75,53.8,3.50,80,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Physics / Applied Physics,Science,2019,BCC/C,70,55,3.52,80,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Physics / Applied Physics,Science,2018,BCC/B,71.25,56.3,3.52,87,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Physics / Applied Physics,Science,2017,BCC/B,71.25,56.3,3.48,98,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Physics / Applied Physics,Science,2016,CCC/D,66.25,51.3,3.44,121,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Physics / Applied Physics,Science,2015,CCD/D,63.75,48.8,3.47,121,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Physics / Applied Physics,Science,2014,CCD/C,65,50,3.34,156,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Accountancy*,Nanyang Business School,2025,BBC/B,73.75,58.8,3.63,298,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Accountancy*,Nanyang Business School,2024,ABC/C,75,60,3.62,314,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Accountancy*,Nanyang Business School,2023,BBC/C,72.5,57.5,3.59,357,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Accountancy*,Nanyang Business School,2022,BCC/B,71.25,56.3,3.65,352,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Accountancy*,Nanyang Business School,2021,BBC/C,72.5,57.5,3.63,414,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Accountancy*,Nanyang Business School,2020,BBC/C,72.5,57.5,3.74,481,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Accountancy*,Nanyang Business School,2019,ABC/B,76.25,61.3,3.63,507,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Accountancy*,Nanyang Business School,2018,AAC/B,78.75,63.8,3.71,541,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Accountancy*,Nanyang Business School,2017,AAB/B,81.25,66.3,3.73,611,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Accountancy*,Nanyang Business School,2016,AAB/B,81.25,66.3,3.80,618,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Accountancy*,Nanyang Business School,2015,AAA/C,82.5,67.5,3.78,606,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Accountancy*,Nanyang Business School,2014,AAA/C,82.5,67.5,3.78,629,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Business*,Nanyang Business School,2025,BBC/B,73.75,58.8,3.65,732,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Business*,Nanyang Business School,2024,ABC/C,75,60,3.66,664,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Business*,Nanyang Business School,2023,BBC/B,73.75,58.8,3.64,796,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Business*,Nanyang Business School,2022,BBC/B,73.75,58.8,3.64,806,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Business*,Nanyang Business School,2021,BBC/B,73.75,58.8,3.64,927,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Business*,Nanyang Business School,2020,BCC/B,71.25,56.3,3.61,935,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Business*,Nanyang Business School,2019,ABC/C,75,60,3.62,837,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Business*,Nanyang Business School,2018,AAC/C,77.5,62.5,3.73,750,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Business*,Nanyang Business School,2017,AAB/C,80,65,3.75,659,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Business*,Nanyang Business School,2016,AAB/C,80,65,3.81,626,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Business*,Nanyang Business School,2015,AAC/B,78.75,63.8,3.80,665,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Business*,Nanyang Business School,2014,AAB/B,81.25,66.3,3.79,643,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Applied Computing in Finance*,Nanyang Business School,2025,AAC/C,77.5,62.5,3.72,39,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Applied Computing in Finance*,Nanyang Business School,2024,AAC/B,78.75,63.8,3.81,44,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Applied Computing in Finance*,Nanyang Business School,2023,New Programme,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Applied Computing in Finance*,Nanyang Business School,2022,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Applied Computing in Finance*,Nanyang Business School,2021,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Applied Computing in Finance*,Nanyang Business School,2020,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Applied Computing in Finance*,Nanyang Business School,2019,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Applied Computing in Finance*,Nanyang Business School,2018,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Applied Computing in Finance*,Nanyang Business School,2017,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Applied Computing in Finance*,Nanyang Business School,2016,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Applied Computing in Finance*,Nanyang Business School,2015,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Applied Computing in Finance*,Nanyang Business School,2014,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,SOH Double Major Programmes*,"Humanities, Arts, & Social Sciences",2025,AAA/C,82.5,67.5,3.51,39,https://sgschoolkaki.com/ntu-igp-historical
+NTU,SOH Double Major Programmes*,"Humanities, Arts, & Social Sciences",2024,AAA/C,82.5,67.5,3.57,33,https://sgschoolkaki.com/ntu-igp-historical
+NTU,SOH Double Major Programmes*,"Humanities, Arts, & Social Sciences",2023,AAA/C,82.5,67.5,3.51,54,https://sgschoolkaki.com/ntu-igp-historical
+NTU,SOH Double Major Programmes*,"Humanities, Arts, & Social Sciences",2022,AAB/B,81.25,66.3,3.55,37,https://sgschoolkaki.com/ntu-igp-historical
+NTU,SOH Double Major Programmes*,"Humanities, Arts, & Social Sciences",2021,AAB/B,81.25,66.3,3.54,51,https://sgschoolkaki.com/ntu-igp-historical
+NTU,SOH Double Major Programmes*,"Humanities, Arts, & Social Sciences",2020,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,SOH Double Major Programmes*,"Humanities, Arts, & Social Sciences",2019,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,SOH Double Major Programmes*,"Humanities, Arts, & Social Sciences",2018,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,SOH Double Major Programmes*,"Humanities, Arts, & Social Sciences",2017,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,SOH Double Major Programmes*,"Humanities, Arts, & Social Sciences",2016,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,SOH Double Major Programmes*,"Humanities, Arts, & Social Sciences",2015,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,SOH Double Major Programmes*,"Humanities, Arts, & Social Sciences",2014,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,SSS Double Major Programmes,"Humanities, Arts, & Social Sciences",2025,AAA/C,82.5,67.5,—,19,https://sgschoolkaki.com/ntu-igp-historical
+NTU,SSS Double Major Programmes,"Humanities, Arts, & Social Sciences",2024,AAA/B,83.75,68.8,—,32,https://sgschoolkaki.com/ntu-igp-historical
+NTU,SSS Double Major Programmes,"Humanities, Arts, & Social Sciences",2023,AAA/B,83.75,68.8,—,43,https://sgschoolkaki.com/ntu-igp-historical
+NTU,SSS Double Major Programmes,"Humanities, Arts, & Social Sciences",2022,AAA/B,83.75,68.8,3.76,26,https://sgschoolkaki.com/ntu-igp-historical
+NTU,SSS Double Major Programmes,"Humanities, Arts, & Social Sciences",2021,AAA/B,83.75,68.8,3.77,36,https://sgschoolkaki.com/ntu-igp-historical
+NTU,SSS Double Major Programmes,"Humanities, Arts, & Social Sciences",2020,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,SSS Double Major Programmes,"Humanities, Arts, & Social Sciences",2019,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,SSS Double Major Programmes,"Humanities, Arts, & Social Sciences",2018,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,SSS Double Major Programmes,"Humanities, Arts, & Social Sciences",2017,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,SSS Double Major Programmes,"Humanities, Arts, & Social Sciences",2016,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,SSS Double Major Programmes,"Humanities, Arts, & Social Sciences",2015,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,SSS Double Major Programmes,"Humanities, Arts, & Social Sciences",2014,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,"Art, Design & Media*","Humanities, Arts, & Social Sciences",2025,CCC/C,67.5,52.5,3.43,125,https://sgschoolkaki.com/ntu-igp-historical
+NTU,"Art, Design & Media*","Humanities, Arts, & Social Sciences",2024,BCC/C,70,55,3.43,127,https://sgschoolkaki.com/ntu-igp-historical
+NTU,"Art, Design & Media*","Humanities, Arts, & Social Sciences",2023,BBC/C,72.5,57.5,3.41,127,https://sgschoolkaki.com/ntu-igp-historical
+NTU,"Art, Design & Media*","Humanities, Arts, & Social Sciences",2022,BCC/C,70,55,3.38,127,https://sgschoolkaki.com/ntu-igp-historical
+NTU,"Art, Design & Media*","Humanities, Arts, & Social Sciences",2021,BCC/B,71.25,56.3,3.36,124,https://sgschoolkaki.com/ntu-igp-historical
+NTU,"Art, Design & Media*","Humanities, Arts, & Social Sciences",2020,CCC/C,67.5,52.5,3.33,139,https://sgschoolkaki.com/ntu-igp-historical
+NTU,"Art, Design & Media*","Humanities, Arts, & Social Sciences",2019,CCD/C,65,50,3.30,145,https://sgschoolkaki.com/ntu-igp-historical
+NTU,"Art, Design & Media*","Humanities, Arts, & Social Sciences",2018,CCD/C,65,50,3.26,157,https://sgschoolkaki.com/ntu-igp-historical
+NTU,"Art, Design & Media*","Humanities, Arts, & Social Sciences",2017,CCD/D,63.75,48.8,3.28,172,https://sgschoolkaki.com/ntu-igp-historical
+NTU,"Art, Design & Media*","Humanities, Arts, & Social Sciences",2016,CCD/C,65,50,3.23,168,https://sgschoolkaki.com/ntu-igp-historical
+NTU,"Art, Design & Media*","Humanities, Arts, & Social Sciences",2015,CCD/C,65,50,3.23,169,https://sgschoolkaki.com/ntu-igp-historical
+NTU,"Art, Design & Media*","Humanities, Arts, & Social Sciences",2014,CDD/C,62.5,47.5,3.32,167,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Chinese*,"Humanities, Arts, & Social Sciences",2025,BBC/C,72.5,57.5,3.41,73,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Chinese*,"Humanities, Arts, & Social Sciences",2024,BBC/C,72.5,57.5,3.38,74,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Chinese*,"Humanities, Arts, & Social Sciences",2023,BCC/B,71.25,56.3,3.41,75,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Chinese*,"Humanities, Arts, & Social Sciences",2022,BCC/B,71.25,56.3,3.42,75,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Chinese*,"Humanities, Arts, & Social Sciences",2021,BCC/C,70,55,3.49,71,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Chinese*,"Humanities, Arts, & Social Sciences",2020,CCC/C,67.5,52.5,3.29,94,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Chinese*,"Humanities, Arts, & Social Sciences",2019,BBC/C,72.5,57.5,3.41,73,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Chinese*,"Humanities, Arts, & Social Sciences",2018,BCC/C,70,55,3.44,88,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Chinese*,"Humanities, Arts, & Social Sciences",2017,BCC/C,70,55,3.44,92,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Chinese*,"Humanities, Arts, & Social Sciences",2016,BCC/C,70,55,3.46,99,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Chinese*,"Humanities, Arts, & Social Sciences",2015,BCC/D,68.75,53.8,3.37,111,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Chinese*,"Humanities, Arts, & Social Sciences",2014,BCC/C,70,55,3.48,95,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Communication Studies*,"Humanities, Arts, & Social Sciences",2025,ABC/B,76.25,61.3,3.66,154,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Communication Studies*,"Humanities, Arts, & Social Sciences",2024,AAC/C,77.5,62.5,3.70,167,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Communication Studies*,"Humanities, Arts, & Social Sciences",2023,AAC/B,78.75,63.8,3.70,155,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Communication Studies*,"Humanities, Arts, & Social Sciences",2022,AAB/B,81.25,66.3,3.71,159,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Communication Studies*,"Humanities, Arts, & Social Sciences",2021,AAB/B,81.25,66.3,3.71,176,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Communication Studies*,"Humanities, Arts, & Social Sciences",2020,AAB/C,80,65,3.68,170,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Communication Studies*,"Humanities, Arts, & Social Sciences",2019,AAA/B,83.75,68.8,3.68,168,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Communication Studies*,"Humanities, Arts, & Social Sciences",2018,AAB/B,81.25,66.3,—,188,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Communication Studies*,"Humanities, Arts, & Social Sciences",2017,AAC/B,78.75,63.8,3.72,189,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Communication Studies*,"Humanities, Arts, & Social Sciences",2016,AAC/C,77.5,62.5,3.71,190,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Communication Studies*,"Humanities, Arts, & Social Sciences",2015,ABC/B,76.25,61.3,3.74,221,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Communication Studies*,"Humanities, Arts, & Social Sciences",2014,ABC/B,76.25,61.3,3.79,185,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Economics,"Humanities, Arts, & Social Sciences",2025,ABC/B,76.25,61.3,3.60,109,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Economics,"Humanities, Arts, & Social Sciences",2024,BBC/B,73.75,58.8,3.55,122,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Economics,"Humanities, Arts, & Social Sciences",2023,BBC/B,73.75,58.8,3.63,92,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Economics,"Humanities, Arts, & Social Sciences",2022,BBC/C,72.5,57.5,3.57,112,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Economics,"Humanities, Arts, & Social Sciences",2021,AAC/C,77.5,62.5,3.63,100,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Economics,"Humanities, Arts, & Social Sciences",2020,BCC/B,71.25,56.3,3.54,112,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Economics,"Humanities, Arts, & Social Sciences",2019,BBC/B,73.75,58.8,3.51,163,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Economics,"Humanities, Arts, & Social Sciences",2018,ABC/C,75,60,3.57,103,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Economics,"Humanities, Arts, & Social Sciences",2017,ABC/C,75,60,3.61,117,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Economics,"Humanities, Arts, & Social Sciences",2016,ABC/C,75,60,3.69,115,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Economics,"Humanities, Arts, & Social Sciences",2015,ABC/C,75,60,3.63,147,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Economics,"Humanities, Arts, & Social Sciences",2014,ABC/C,75,60,3.71,117,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Economics and Data Science,"Humanities, Arts, & Social Sciences",2025,AAB/B,81.25,66.3,—,49,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Economics and Data Science,"Humanities, Arts, & Social Sciences",2024,AAB/B,81.25,66.3,—,41,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Economics and Data Science,"Humanities, Arts, & Social Sciences",2023,AAA/C,82.5,67.5,3.79,40,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Economics and Data Science,"Humanities, Arts, & Social Sciences",2022,AAB/B,81.25,66.3,3.76,33,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Economics and Data Science,"Humanities, Arts, & Social Sciences",2021,AAA/C,82.5,67.5,—,13,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Economics and Data Science,"Humanities, Arts, & Social Sciences",2020,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Economics and Data Science,"Humanities, Arts, & Social Sciences",2019,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Economics and Data Science,"Humanities, Arts, & Social Sciences",2018,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Economics and Data Science,"Humanities, Arts, & Social Sciences",2017,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Economics and Data Science,"Humanities, Arts, & Social Sciences",2016,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Economics and Data Science,"Humanities, Arts, & Social Sciences",2015,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Economics and Data Science,"Humanities, Arts, & Social Sciences",2014,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,English*,"Humanities, Arts, & Social Sciences",2025,BBC/C,72.5,57.5,3.38,74,https://sgschoolkaki.com/ntu-igp-historical
+NTU,English*,"Humanities, Arts, & Social Sciences",2024,BBC/B,73.75,58.8,3.36,69,https://sgschoolkaki.com/ntu-igp-historical
+NTU,English*,"Humanities, Arts, & Social Sciences",2023,BBC/B,73.75,58.8,3.35,69,https://sgschoolkaki.com/ntu-igp-historical
+NTU,English*,"Humanities, Arts, & Social Sciences",2022,BBC/B,73.75,58.8,3.34,97,https://sgschoolkaki.com/ntu-igp-historical
+NTU,English*,"Humanities, Arts, & Social Sciences",2021,BCC/B,71.25,56.3,3.35,102,https://sgschoolkaki.com/ntu-igp-historical
+NTU,English*,"Humanities, Arts, & Social Sciences",2020,BCC/D,68.75,53.8,3.24,109,https://sgschoolkaki.com/ntu-igp-historical
+NTU,English*,"Humanities, Arts, & Social Sciences",2019,BBC/C,72.5,57.5,3.39,90,https://sgschoolkaki.com/ntu-igp-historical
+NTU,English*,"Humanities, Arts, & Social Sciences",2018,BBC/C,72.5,57.5,3.39,109,https://sgschoolkaki.com/ntu-igp-historical
+NTU,English*,"Humanities, Arts, & Social Sciences",2017,BBC/C,72.5,57.5,3.33,99,https://sgschoolkaki.com/ntu-igp-historical
+NTU,English*,"Humanities, Arts, & Social Sciences",2016,BCC/C,70,55,3.35,123,https://sgschoolkaki.com/ntu-igp-historical
+NTU,English*,"Humanities, Arts, & Social Sciences",2015,BCC/C,70,55,3.32,104,https://sgschoolkaki.com/ntu-igp-historical
+NTU,English*,"Humanities, Arts, & Social Sciences",2014,BCC/B,71.25,56.3,3.34,89,https://sgschoolkaki.com/ntu-igp-historical
+NTU,History*,"Humanities, Arts, & Social Sciences",2025,BCC/B,71.25,56.3,3.41,72,https://sgschoolkaki.com/ntu-igp-historical
+NTU,History*,"Humanities, Arts, & Social Sciences",2024,BCC/C,70,55,3.36,69,https://sgschoolkaki.com/ntu-igp-historical
+NTU,History*,"Humanities, Arts, & Social Sciences",2023,BCC/C,70,55,3.39,80,https://sgschoolkaki.com/ntu-igp-historical
+NTU,History*,"Humanities, Arts, & Social Sciences",2022,BCC/C,70,55,3.35,76,https://sgschoolkaki.com/ntu-igp-historical
+NTU,History*,"Humanities, Arts, & Social Sciences",2021,BCC/D,68.75,53.8,3.47,70,https://sgschoolkaki.com/ntu-igp-historical
+NTU,History*,"Humanities, Arts, & Social Sciences",2020,CCC/C,67.5,52.5,3.23,74,https://sgschoolkaki.com/ntu-igp-historical
+NTU,History*,"Humanities, Arts, & Social Sciences",2019,BBC/B,73.75,58.8,—,49,https://sgschoolkaki.com/ntu-igp-historical
+NTU,History*,"Humanities, Arts, & Social Sciences",2018,BCC/C,70,55,3.49,63,https://sgschoolkaki.com/ntu-igp-historical
+NTU,History*,"Humanities, Arts, & Social Sciences",2017,BCC/B,71.25,56.3,3.45,71,https://sgschoolkaki.com/ntu-igp-historical
+NTU,History*,"Humanities, Arts, & Social Sciences",2016,BCC/C,70,55,3.41,66,https://sgschoolkaki.com/ntu-igp-historical
+NTU,History*,"Humanities, Arts, & Social Sciences",2015,BCC/B,71.25,56.3,3.38,55,https://sgschoolkaki.com/ntu-igp-historical
+NTU,History*,"Humanities, Arts, & Social Sciences",2014,BCC/B,71.25,56.3,—,55,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Linguistics & Multilingual Studies*,"Humanities, Arts, & Social Sciences",2025,BBC/C,72.5,57.5,3.54,54,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Linguistics & Multilingual Studies*,"Humanities, Arts, & Social Sciences",2024,BBC/C,72.5,57.5,3.41,80,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Linguistics & Multilingual Studies*,"Humanities, Arts, & Social Sciences",2023,ABC/C,75,60,3.45,63,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Linguistics & Multilingual Studies*,"Humanities, Arts, & Social Sciences",2022,ABC/C,75,60,3.50,70,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Linguistics & Multilingual Studies*,"Humanities, Arts, & Social Sciences",2021,BCC/B,71.25,56.3,3.46,92,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Linguistics & Multilingual Studies*,"Humanities, Arts, & Social Sciences",2020,BCC/B,71.25,56.3,3.23,89,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Linguistics & Multilingual Studies*,"Humanities, Arts, & Social Sciences",2019,BCC/B,71.25,56.3,3.38,82,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Linguistics & Multilingual Studies*,"Humanities, Arts, & Social Sciences",2018,ABC/C,75,60,3.52,80,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Linguistics & Multilingual Studies*,"Humanities, Arts, & Social Sciences",2017,BBC/B,73.75,58.8,3.53,79,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Linguistics & Multilingual Studies*,"Humanities, Arts, & Social Sciences",2016,BBC/C,72.5,57.5,3.53,79,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Linguistics & Multilingual Studies*,"Humanities, Arts, & Social Sciences",2015,BBC/B,73.75,58.8,3.44,104,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Linguistics & Multilingual Studies*,"Humanities, Arts, & Social Sciences",2014,BBC/C,72.5,57.5,3.49,74,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Philosophy*,"Humanities, Arts, & Social Sciences",2025,BBC/C,72.5,57.5,3.43,32,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Philosophy*,"Humanities, Arts, & Social Sciences",2024,BBC/C,72.5,57.5,3.38,28,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Philosophy*,"Humanities, Arts, & Social Sciences",2023,BBC/C,72.5,57.5,3.43,28,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Philosophy*,"Humanities, Arts, & Social Sciences",2022,BBC/C,72.5,57.5,3.50,39,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Philosophy*,"Humanities, Arts, & Social Sciences",2021,BCC/C,70,55,3.55,41,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Philosophy*,"Humanities, Arts, & Social Sciences",2020,BCC/D,68.75,53.8,3.47,47,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Philosophy*,"Humanities, Arts, & Social Sciences",2019,BCC/C,70,55,3.31,59,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Philosophy*,"Humanities, Arts, & Social Sciences",2018,BCC/B,71.25,56.3,—,35,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Philosophy*,"Humanities, Arts, & Social Sciences",2017,BCC/B,71.25,56.3,—,43,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Philosophy*,"Humanities, Arts, & Social Sciences",2016,BCC/B,71.25,56.3,—,42,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Philosophy*,"Humanities, Arts, & Social Sciences",2015,BCC/B,71.25,56.3,3.48,38,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Philosophy*,"Humanities, Arts, & Social Sciences",2014,BCC/C,70,55,3.48,42,https://sgschoolkaki.com/ntu-igp-historical
+NTU,"Philosophy, Politics, and Economics","Humanities, Arts, & Social Sciences",2025,AAB/B,81.25,66.3,—,14,https://sgschoolkaki.com/ntu-igp-historical
+NTU,"Philosophy, Politics, and Economics","Humanities, Arts, & Social Sciences",2024,AAB/B,81.25,66.3,—,12,https://sgschoolkaki.com/ntu-igp-historical
+NTU,"Philosophy, Politics, and Economics","Humanities, Arts, & Social Sciences",2023,New Programme,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,"Philosophy, Politics, and Economics","Humanities, Arts, & Social Sciences",2022,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,"Philosophy, Politics, and Economics","Humanities, Arts, & Social Sciences",2021,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,"Philosophy, Politics, and Economics","Humanities, Arts, & Social Sciences",2020,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,"Philosophy, Politics, and Economics","Humanities, Arts, & Social Sciences",2019,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,"Philosophy, Politics, and Economics","Humanities, Arts, & Social Sciences",2018,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,"Philosophy, Politics, and Economics","Humanities, Arts, & Social Sciences",2017,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,"Philosophy, Politics, and Economics","Humanities, Arts, & Social Sciences",2016,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,"Philosophy, Politics, and Economics","Humanities, Arts, & Social Sciences",2015,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,"Philosophy, Politics, and Economics","Humanities, Arts, & Social Sciences",2014,NA,—,—,—,—,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Psychology,"Humanities, Arts, & Social Sciences",2025,AAC/B,78.75,63.8,3.64,105,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Psychology,"Humanities, Arts, & Social Sciences",2024,AAC/B,78.75,63.8,3.70,111,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Psychology,"Humanities, Arts, & Social Sciences",2023,AAC/C,77.5,62.5,3.75,137,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Psychology,"Humanities, Arts, & Social Sciences",2022,AAC/B,78.75,63.8,3.73,113,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Psychology,"Humanities, Arts, & Social Sciences",2021,AAC/B,78.75,63.8,3.72,147,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Psychology,"Humanities, Arts, & Social Sciences",2020,AAC/C,77.5,62.5,3.52,134,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Psychology,"Humanities, Arts, & Social Sciences",2019,ABC/C,75,60,3.67,134,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Psychology,"Humanities, Arts, & Social Sciences",2018,AAC/C,77.5,62.5,3.68,117,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Psychology,"Humanities, Arts, & Social Sciences",2017,AAC/C,77.5,62.5,3.74,111,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Psychology,"Humanities, Arts, & Social Sciences",2016,ABC/B,76.25,61.3,3.69,127,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Psychology,"Humanities, Arts, & Social Sciences",2015,ABC/B,76.25,61.3,3.71,133,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Psychology,"Humanities, Arts, & Social Sciences",2014,ABC/C,75,60,3.81,119,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Public Policy & Global Affairs,"Humanities, Arts, & Social Sciences",2025,AAB/B,81.25,66.3,3.60,36,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Public Policy & Global Affairs,"Humanities, Arts, & Social Sciences",2024,AAC/B,78.75,63.8,3.59,55,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Public Policy & Global Affairs,"Humanities, Arts, & Social Sciences",2023,AAB/B,81.25,66.3,3.62,41,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Public Policy & Global Affairs,"Humanities, Arts, & Social Sciences",2022,AAC/B,78.75,63.8,3.60,47,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Public Policy & Global Affairs,"Humanities, Arts, & Social Sciences",2021,AAB/C,80,65,3.64,45,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Public Policy & Global Affairs,"Humanities, Arts, & Social Sciences",2020,ABC/C,75,60,3.50,52,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Public Policy & Global Affairs,"Humanities, Arts, & Social Sciences",2019,ABC/C,75,60,3.56,65,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Public Policy & Global Affairs,"Humanities, Arts, & Social Sciences",2018,ABC/C,75,60,3.67,59,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Public Policy & Global Affairs,"Humanities, Arts, & Social Sciences",2017,BBC/B,73.75,58.8,3.63,65,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Public Policy & Global Affairs,"Humanities, Arts, & Social Sciences",2016,BBC/C,72.5,57.5,3.64,52,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Public Policy & Global Affairs,"Humanities, Arts, & Social Sciences",2015,ABC/C,75,60,3.62,60,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Public Policy & Global Affairs,"Humanities, Arts, & Social Sciences",2014,ABC/C,75,60,3.63,42,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Sociology,"Humanities, Arts, & Social Sciences",2025,BBC/C,72.5,57.5,3.59,84,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Sociology,"Humanities, Arts, & Social Sciences",2024,BBC/C,72.5,57.5,3.59,93,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Sociology,"Humanities, Arts, & Social Sciences",2023,BCC/B,71.25,56.3,3.59,86,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Sociology,"Humanities, Arts, & Social Sciences",2022,BBC/C,72.5,57.5,3.61,99,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Sociology,"Humanities, Arts, & Social Sciences",2021,ABC/C,75,60,3.62,88,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Sociology,"Humanities, Arts, & Social Sciences",2020,BBC/C,72.5,57.5,3.56,100,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Sociology,"Humanities, Arts, & Social Sciences",2019,BBC/C,72.5,57.5,3.47,139,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Sociology,"Humanities, Arts, & Social Sciences",2018,BBC/C,72.5,57.5,3.56,116,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Sociology,"Humanities, Arts, & Social Sciences",2017,BBC/B,73.75,58.8,3.58,98,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Sociology,"Humanities, Arts, & Social Sciences",2016,BBC/B,73.75,58.8,3.64,86,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Sociology,"Humanities, Arts, & Social Sciences",2015,BCC/B,71.25,56.3,3.58,170,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Sociology,"Humanities, Arts, & Social Sciences",2014,BBC/C,72.5,57.5,3.47,128,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Arts (Academic Discipline & Education)*,National Institute of Education,2025,BCC/B,71.25,56.3,—,51,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Arts (Academic Discipline & Education)*,National Institute of Education,2024,BBC/C,72.5,57.5,—,30,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Arts (Academic Discipline & Education)*,National Institute of Education,2023,BCC/C,70,55,—,42,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Arts (Academic Discipline & Education)*,National Institute of Education,2022,BCC/C,70,55,—,39,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Arts (Academic Discipline & Education)*,National Institute of Education,2021,BBC/B,73.75,58.8,—,33,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Arts (Academic Discipline & Education)*,National Institute of Education,2020,ABC/B,76.25,61.3,—,41,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Arts (Academic Discipline & Education)*,National Institute of Education,2019,ABC/B,76.25,61.3,—,28,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Arts (Academic Discipline & Education)*,National Institute of Education,2018,BBC/B,73.75,58.8,—,33,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Arts (Academic Discipline & Education)*,National Institute of Education,2017,ABC/B,76.25,61.3,—,41,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Arts (Academic Discipline & Education)*,National Institute of Education,2016,ABC/B,76.25,61.3,3.59,33,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Arts (Academic Discipline & Education)*,National Institute of Education,2015,ABC/D,73.75,58.8,—,36,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Arts (Academic Discipline & Education)*,National Institute of Education,2014,NA,—,—,3.48,86,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Science (Academic Discipline & Education)*,National Institute of Education,2025,BBC/C,72.5,57.5,—,26,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Science (Academic Discipline & Education)*,National Institute of Education,2024,AAB/C,80,65,—,32,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Science (Academic Discipline & Education)*,National Institute of Education,2023,ABC/B,76.25,61.3,—,22,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Science (Academic Discipline & Education)*,National Institute of Education,2022,AAC/B,78.75,63.8,—,24,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Science (Academic Discipline & Education)*,National Institute of Education,2021,AAC/B,78.75,63.8,—,32,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Science (Academic Discipline & Education)*,National Institute of Education,2020,AAC/B,78.75,63.8,—,25,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Science (Academic Discipline & Education)*,National Institute of Education,2019,AAB/B,81.25,66.3,—,29,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Science (Academic Discipline & Education)*,National Institute of Education,2018,AAB/C,80,65,—,37,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Science (Academic Discipline & Education)*,National Institute of Education,2017,AAC/C,77.5,62.5,—,16,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Science (Academic Discipline & Education)*,National Institute of Education,2016,AAC/C,77.5,62.5,3.78,39,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Science (Academic Discipline & Education)*,National Institute of Education,2015,AAC/C,77.5,62.5,—,22,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Science (Academic Discipline & Education)*,National Institute of Education,2014,ABC/C,75,60,3.37,34,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Sport Science & Management*,National Institute of Education,2025,BCC/D,68.75,53.8,3.47,72,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Sport Science & Management*,National Institute of Education,2024,CCC/C,67.5,52.5,3.52,74,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Sport Science & Management*,National Institute of Education,2023,BCC/D,68.75,53.8,3.43,69,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Sport Science & Management*,National Institute of Education,2022,BCC/D,68.75,53.8,3.54,70,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Sport Science & Management*,National Institute of Education,2021,BCC/D,68.75,53.8,3.55,74,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Sport Science & Management*,National Institute of Education,2020,BCC/C,70,55,3.64,78,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Sport Science & Management*,National Institute of Education,2019,BCC/B,71.25,56.3,3.54,74,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Sport Science & Management*,National Institute of Education,2018,BBC/C,72.5,57.5,3.58,77,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Sport Science & Management*,National Institute of Education,2017,BBC/B,73.75,58.8,3.67,77,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Sport Science & Management*,National Institute of Education,2016,BBC/B,73.75,58.8,3.61,77,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Sport Science & Management*,National Institute of Education,2015,ABC/C,75,60,3.64,75,https://sgschoolkaki.com/ntu-igp-historical
+NTU,Sport Science & Management*,National Institute of Education,2014,ABC/D,73.75,58.8,3.68,75,https://sgschoolkaki.com/ntu-igp-historical
+SMU,Accountancy,Accountancy,2025,BBB/C,75,60,3.71,268,https://sgschoolkaki.com/smu-igp-historical
+SMU,Accountancy,Accountancy,2024,BBB/C,75,60,3.69,251,https://sgschoolkaki.com/smu-igp-historical
+SMU,Accountancy,Accountancy,2023,BBC/C,72.5,57.5,3.63,272,https://sgschoolkaki.com/smu-igp-historical
+SMU,Accountancy,Accountancy,2022,BBC/C,72.5,57.5,3.63,317,https://sgschoolkaki.com/smu-igp-historical
+SMU,Accountancy,Accountancy,2021,BBC/C,72.5,57.5,3.54,348,https://sgschoolkaki.com/smu-igp-historical
+SMU,Accountancy,Accountancy,2020,BBC/C,72.5,57.5,3.53,333,https://sgschoolkaki.com/smu-igp-historical
+SMU,Accountancy,Accountancy,2019,ABB/C,77.5,62.5,3.68,349,https://sgschoolkaki.com/smu-igp-historical
+SMU,Accountancy,Accountancy,2018,AAB/B,81.25,66.3,3.70,301,https://sgschoolkaki.com/smu-igp-historical
+SMU,Accountancy,Accountancy,2017,AAB/B,81.25,66.3,3.70,292,https://sgschoolkaki.com/smu-igp-historical
+SMU,Accountancy,Accountancy,2016,AAB/B,81.25,66.3,3.72,292,https://sgschoolkaki.com/smu-igp-historical
+SMU,Accountancy,Accountancy,2015,AAB/C,80,65,3.71,299,https://sgschoolkaki.com/smu-igp-historical
+SMU,Accountancy,Accountancy,2014,AAB/B,81.25,66.3,3.72,308,https://sgschoolkaki.com/smu-igp-historical
+SMU,Business Management,Business,2025,ABB/C,77.5,62.5,3.78,980,https://sgschoolkaki.com/smu-igp-historical
+SMU,Business Management,Business,2024,ABB/C,77.5,62.5,3.80,852,https://sgschoolkaki.com/smu-igp-historical
+SMU,Business Management,Business,2023,BBB/C,75,60,3.70,960,https://sgschoolkaki.com/smu-igp-historical
+SMU,Business Management,Business,2022,BBB/B,76.25,61.3,3.70,880,https://sgschoolkaki.com/smu-igp-historical
+SMU,Business Management,Business,2021,BBB/B,76.25,61.3,3.68,894,https://sgschoolkaki.com/smu-igp-historical
+SMU,Business Management,Business,2020,BBB/C,75,60,3.66,880,https://sgschoolkaki.com/smu-igp-historical
+SMU,Business Management,Business,2019,ABB/C,77.5,62.5,3.68,840,https://sgschoolkaki.com/smu-igp-historical
+SMU,Business Management,Business,2018,ABB/C,77.5,62.5,3.70,798,https://sgschoolkaki.com/smu-igp-historical
+SMU,Business Management,Business,2017,ABB/C,77.5,62.5,3.70,764,https://sgschoolkaki.com/smu-igp-historical
+SMU,Business Management,Business,2016,ABB/C,77.5,62.5,3.72,760,https://sgschoolkaki.com/smu-igp-historical
+SMU,Business Management,Business,2015,BBB/B,76.25,61.3,3.70,772,https://sgschoolkaki.com/smu-igp-historical
+SMU,Business Management,Business,2014,BBB/B,76.25,61.3,3.71,739,https://sgschoolkaki.com/smu-igp-historical
+SMU,Law,Yong Pung How Law,2025,AAA/A,85,70,3.73,182,https://sgschoolkaki.com/smu-igp-historical
+SMU,Law,Yong Pung How Law,2024,AAA/A,85,70,3.75,177,https://sgschoolkaki.com/smu-igp-historical
+SMU,Law,Yong Pung How Law,2023,AAA/A,85,70,—,212,https://sgschoolkaki.com/smu-igp-historical
+SMU,Law,Yong Pung How Law,2022,AAA/A,85,70,—,175,https://sgschoolkaki.com/smu-igp-historical
+SMU,Law,Yong Pung How Law,2021,AAA/B,83.75,68.8,—,187,https://sgschoolkaki.com/smu-igp-historical
+SMU,Law,Yong Pung How Law,2020,AAA/A,85,70,—,168,https://sgschoolkaki.com/smu-igp-historical
+SMU,Law,Yong Pung How Law,2019,AAA/A,85,70,—,174,https://sgschoolkaki.com/smu-igp-historical
+SMU,Law,Yong Pung How Law,2018,AAA/A,85,70,—,169,https://sgschoolkaki.com/smu-igp-historical
+SMU,Law,Yong Pung How Law,2017,AAA/A,85,70,—,170,https://sgschoolkaki.com/smu-igp-historical
+SMU,Law,Yong Pung How Law,2016,AAA/A,85,70,—,163,https://sgschoolkaki.com/smu-igp-historical
+SMU,Law,Yong Pung How Law,2015,AAA/A,85,70,—,154,https://sgschoolkaki.com/smu-igp-historical
+SMU,Law,Yong Pung How Law,2014,AAA/A,85,70,—,155,https://sgschoolkaki.com/smu-igp-historical
+SMU,Economics,Economics,2025,BBB/C,75,60,3.65,217,https://sgschoolkaki.com/smu-igp-historical
+SMU,Economics,Economics,2024,BBB/C,75,60,3.67,220,https://sgschoolkaki.com/smu-igp-historical
+SMU,Economics,Economics,2023,BBC/B,73.75,58.8,3.61,199,https://sgschoolkaki.com/smu-igp-historical
+SMU,Economics,Economics,2022,BBC/B,73.75,58.8,3.61,218,https://sgschoolkaki.com/smu-igp-historical
+SMU,Economics,Economics,2021,BBC/C,72.5,57.5,3.51,257,https://sgschoolkaki.com/smu-igp-historical
+SMU,Economics,Economics,2020,BCC/C,70,55,3.53,263,https://sgschoolkaki.com/smu-igp-historical
+SMU,Economics,Economics,2019,BBC/A,75,60,3.69,264,https://sgschoolkaki.com/smu-igp-historical
+SMU,Economics,Economics,2018,BBC/B,73.75,58.8,3.70,267,https://sgschoolkaki.com/smu-igp-historical
+SMU,Economics,Economics,2017,BBC/B,73.75,58.8,3.70,241,https://sgschoolkaki.com/smu-igp-historical
+SMU,Economics,Economics,2016,BBC/B,73.75,58.8,3.72,252,https://sgschoolkaki.com/smu-igp-historical
+SMU,Economics,Economics,2015,BBC/C,72.5,57.5,3.71,254,https://sgschoolkaki.com/smu-igp-historical
+SMU,Economics,Economics,2014,BBC/B,73.75,58.8,3.72,254,https://sgschoolkaki.com/smu-igp-historical
+SMU,Information Systems Management,Computing and Information Systems,2025,BBC/C,72.5,57.5,3.61,406,https://sgschoolkaki.com/smu-igp-historical
+SMU,Information Systems Management,Computing and Information Systems,2024,BBB/C,75,60,3.69,389,https://sgschoolkaki.com/smu-igp-historical
+SMU,Information Systems Management,Computing and Information Systems,2023,BBB/C,75,60,3.71,391,https://sgschoolkaki.com/smu-igp-historical
+SMU,Information Systems Management,Computing and Information Systems,2022,BBB/C,75,60,3.71,389,https://sgschoolkaki.com/smu-igp-historical
+SMU,Information Systems Management,Computing and Information Systems,2021,BBB/C,75,60,3.70,417,https://sgschoolkaki.com/smu-igp-historical
+SMU,Information Systems Management,Computing and Information Systems,2020,BBC/B,73.75,58.8,3.53,447,https://sgschoolkaki.com/smu-igp-historical
+SMU,Information Systems Management,Computing and Information Systems,2019,BBC/B,73.75,58.8,3.57,448,https://sgschoolkaki.com/smu-igp-historical
+SMU,Information Systems Management,Computing and Information Systems,2018,BBC/B,73.75,58.8,3.52,413,https://sgschoolkaki.com/smu-igp-historical
+SMU,Information Systems Management,Computing and Information Systems,2017,BBC/B,73.75,58.8,3.57,317,https://sgschoolkaki.com/smu-igp-historical
+SMU,Information Systems Management,Computing and Information Systems,2016,BBC/C,72.5,57.5,3.54,273,https://sgschoolkaki.com/smu-igp-historical
+SMU,Information Systems Management,Computing and Information Systems,2015,BCC/C,70,55,3.50,278,https://sgschoolkaki.com/smu-igp-historical
+SMU,Information Systems Management,Computing and Information Systems,2014,BCC/D,68.75,53.8,3.52,275,https://sgschoolkaki.com/smu-igp-historical
+SMU,Computer Science,Computing and Information Systems,2025,AAB/B,81.25,66.3,3.80,135,https://sgschoolkaki.com/smu-igp-historical
+SMU,Computer Science,Computing and Information Systems,2024,AAB/A,82.5,67.5,3.80,147,https://sgschoolkaki.com/smu-igp-historical
+SMU,Computer Science,Computing and Information Systems,2023,AAB/A,82.5,67.5,3.81,141,https://sgschoolkaki.com/smu-igp-historical
+SMU,Computer Science,Computing and Information Systems,2022,AAB/A,82.5,67.5,3.80,154,https://sgschoolkaki.com/smu-igp-historical
+SMU,Computer Science,Computing and Information Systems,2021,AAB/B,81.25,66.3,3.80,93,https://sgschoolkaki.com/smu-igp-historical
+SMU,Computer Science,Computing and Information Systems,2020,ABB/A,80,65,3.75,105,https://sgschoolkaki.com/smu-igp-historical
+SMU,Computer Science,Computing and Information Systems,2019,AAB/B,81.25,66.3,3.75,49,https://sgschoolkaki.com/smu-igp-historical
+SMU,Computer Science,Computing and Information Systems,2018,NA,—,—,—,—,https://sgschoolkaki.com/smu-igp-historical
+SMU,Computer Science,Computing and Information Systems,2017,NA,—,—,—,—,https://sgschoolkaki.com/smu-igp-historical
+SMU,Computer Science,Computing and Information Systems,2016,NA,—,—,—,—,https://sgschoolkaki.com/smu-igp-historical
+SMU,Computer Science,Computing and Information Systems,2015,NA,—,—,—,—,https://sgschoolkaki.com/smu-igp-historical
+SMU,Computer Science,Computing and Information Systems,2014,NA,—,—,—,—,https://sgschoolkaki.com/smu-igp-historical
+SMU,Computing & Law,Computing and Information Systems,2025,ABB/A,80,65,—,30,https://sgschoolkaki.com/smu-igp-historical
+SMU,Computing & Law,Computing and Information Systems,2024,ABB/A,80,65,—,18,https://sgschoolkaki.com/smu-igp-historical
+SMU,Computing & Law,Computing and Information Systems,2023,ABB/A,80,65,—,24,https://sgschoolkaki.com/smu-igp-historical
+SMU,Computing & Law,Computing and Information Systems,2022,ABB/A,80,65,—,30,https://sgschoolkaki.com/smu-igp-historical
+SMU,Computing & Law,Computing and Information Systems,2021,ABB/A,80,65,—,25,https://sgschoolkaki.com/smu-igp-historical
+SMU,Computing & Law,Computing and Information Systems,2020,ABB/A,80,65,—,21,https://sgschoolkaki.com/smu-igp-historical
+SMU,Computing & Law,Computing and Information Systems,2019,NA,—,—,—,—,https://sgschoolkaki.com/smu-igp-historical
+SMU,Computing & Law,Computing and Information Systems,2018,NA,—,—,—,—,https://sgschoolkaki.com/smu-igp-historical
+SMU,Computing & Law,Computing and Information Systems,2017,NA,—,—,—,—,https://sgschoolkaki.com/smu-igp-historical
+SMU,Computing & Law,Computing and Information Systems,2016,NA,—,—,—,—,https://sgschoolkaki.com/smu-igp-historical
+SMU,Computing & Law,Computing and Information Systems,2015,NA,—,—,—,—,https://sgschoolkaki.com/smu-igp-historical
+SMU,Computing & Law,Computing and Information Systems,2014,NA,—,—,—,—,https://sgschoolkaki.com/smu-igp-historical
+SMU,Software Engineering (WSDeg),Computing and Information Systems,2025,BBC/B,73.75,58.8,3.67,89,https://sgschoolkaki.com/smu-igp-historical
+SMU,Software Engineering (WSDeg),Computing and Information Systems,2024,BBB/C,75,60,3.66,83,https://sgschoolkaki.com/smu-igp-historical
+SMU,Software Engineering (WSDeg),Computing and Information Systems,2023,BBB/C,75,60,3.71,34,https://sgschoolkaki.com/smu-igp-historical
+SMU,Software Engineering (WSDeg),Computing and Information Systems,2022,BBB/C,75,60,3.71,37,https://sgschoolkaki.com/smu-igp-historical
+SMU,Software Engineering (WSDeg),Computing and Information Systems,2021,NA,—,—,—,—,https://sgschoolkaki.com/smu-igp-historical
+SMU,Software Engineering (WSDeg),Computing and Information Systems,2020,NA,—,—,—,—,https://sgschoolkaki.com/smu-igp-historical
+SMU,Software Engineering (WSDeg),Computing and Information Systems,2019,NA,—,—,—,—,https://sgschoolkaki.com/smu-igp-historical
+SMU,Software Engineering (WSDeg),Computing and Information Systems,2018,NA,—,—,—,—,https://sgschoolkaki.com/smu-igp-historical
+SMU,Software Engineering (WSDeg),Computing and Information Systems,2017,NA,—,—,—,—,https://sgschoolkaki.com/smu-igp-historical
+SMU,Software Engineering (WSDeg),Computing and Information Systems,2016,NA,—,—,—,—,https://sgschoolkaki.com/smu-igp-historical
+SMU,Software Engineering (WSDeg),Computing and Information Systems,2015,NA,—,—,—,—,https://sgschoolkaki.com/smu-igp-historical
+SMU,Software Engineering (WSDeg),Computing and Information Systems,2014,NA,—,—,—,—,https://sgschoolkaki.com/smu-igp-historical
+SMU,Social Sciences,Social Sciences,2025,BBB/C,75,60,3.65,216,https://sgschoolkaki.com/smu-igp-historical
+SMU,Social Sciences,Social Sciences,2024,BBB/C,75,60,3.66,211,https://sgschoolkaki.com/smu-igp-historical
+SMU,Social Sciences,Social Sciences,2023,BBB/C,75,60,3.62,277,https://sgschoolkaki.com/smu-igp-historical
+SMU,Social Sciences,Social Sciences,2022,BBB/C,75,60,3.67,192,https://sgschoolkaki.com/smu-igp-historical
+SMU,Social Sciences,Social Sciences,2021,BBB/B,76.25,61.3,3.65,237,https://sgschoolkaki.com/smu-igp-historical
+SMU,Social Sciences,Social Sciences,2020,BBC/B,73.75,58.8,3.66,232,https://sgschoolkaki.com/smu-igp-historical
+SMU,Social Sciences,Social Sciences,2019,BBC/B,73.75,58.8,3.66,244,https://sgschoolkaki.com/smu-igp-historical
+SMU,Social Sciences,Social Sciences,2018,BBC/B,73.75,58.8,3.70,237,https://sgschoolkaki.com/smu-igp-historical
+SMU,Social Sciences,Social Sciences,2017,BBC/B,73.75,58.8,3.70,234,https://sgschoolkaki.com/smu-igp-historical
+SMU,Social Sciences,Social Sciences,2016,BBC/B,73.75,58.8,3.71,236,https://sgschoolkaki.com/smu-igp-historical
+SMU,Social Sciences,Social Sciences,2015,BBC/C,72.5,57.5,3.71,201,https://sgschoolkaki.com/smu-igp-historical
+SMU,Social Sciences,Social Sciences,2014,BBC/C,72.5,57.5,3.70,204,https://sgschoolkaki.com/smu-igp-historical
+SMU,Deferred Declaration of Degree (College of Integrative Studies),Integrative Studies,2025,ABB/A,80,65,3.73,71,https://sgschoolkaki.com/smu-igp-historical
+SMU,Deferred Declaration of Degree (College of Integrative Studies),Integrative Studies,2024,ABB/A,80,65,3.73,59,https://sgschoolkaki.com/smu-igp-historical
+SMU,Deferred Declaration of Degree (College of Integrative Studies),Integrative Studies,2023,ABB/B,78.75,63.8,3.74,62,https://sgschoolkaki.com/smu-igp-historical
+SMU,Deferred Declaration of Degree (College of Integrative Studies),Integrative Studies,2022,NA,—,—,—,—,https://sgschoolkaki.com/smu-igp-historical
+SMU,Deferred Declaration of Degree (College of Integrative Studies),Integrative Studies,2021,NA,—,—,—,—,https://sgschoolkaki.com/smu-igp-historical
+SMU,Deferred Declaration of Degree (College of Integrative Studies),Integrative Studies,2020,NA,—,—,—,—,https://sgschoolkaki.com/smu-igp-historical
+SMU,Deferred Declaration of Degree (College of Integrative Studies),Integrative Studies,2019,NA,—,—,—,—,https://sgschoolkaki.com/smu-igp-historical
+SMU,Deferred Declaration of Degree (College of Integrative Studies),Integrative Studies,2018,NA,—,—,—,—,https://sgschoolkaki.com/smu-igp-historical
+SMU,Deferred Declaration of Degree (College of Integrative Studies),Integrative Studies,2017,NA,—,—,—,—,https://sgschoolkaki.com/smu-igp-historical
+SMU,Deferred Declaration of Degree (College of Integrative Studies),Integrative Studies,2016,NA,—,—,—,—,https://sgschoolkaki.com/smu-igp-historical
+SMU,Deferred Declaration of Degree (College of Integrative Studies),Integrative Studies,2015,NA,—,—,—,—,https://sgschoolkaki.com/smu-igp-historical
+SMU,Deferred Declaration of Degree (College of Integrative Studies),Integrative Studies,2014,NA,—,—,—,—,https://sgschoolkaki.com/smu-igp-historical
